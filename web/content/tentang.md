@@ -6,7 +6,7 @@ description = "Mengenal MrKarir AI, misi dan pengelolanya, Kusnadi Ya."
 
 ## Pengelola dan penanggung jawab
 
-**Kusnadi Ya** adalah pengembang independen, pembangun otomasi AI, dan teknisi TI. Minat dan keterampilannya mencakup jaringan komputer, HTML, copywriting, SEO, otomasi, serta pengelolaan informasi digital. Ia juga memiliki pengalaman operasional logistik dan pemeriksaan data penerimaan barang.
+**Kusnadi Ya** adalah pengembang independen, pembangun otomasi AI, dan teknisi TI yang berdomisili di **Ogan Komering Ilir, Sumatera Selatan, Indonesia**. Minat dan keterampilannya mencakup jaringan komputer, HTML, copywriting, SEO, otomasi, serta pengelolaan informasi digital. Ia juga memiliki pengalaman operasional logistik dan pemeriksaan data penerimaan barang.
 
 Pengalaman tersebut menjadi bekal untuk menyusun panduan yang dekat dengan kebutuhan belajar dan kerja. Isi situs tetap perlu dibaca sesuai konteks; pengalaman pribadi pengelola bukan pengganti ketentuan resmi lembaga atau perusahaan.
 
@@ -30,5 +30,7 @@ Konten dapat disusun dengan bantuan AI. Contoh, infografik, dan latihan bersifat
 ## Profil publik pengelola
 
 - [GitHub — Mrkus-Dev](https://github.com/Mrkus-Dev)
+- [LinkedIn — Kusnadi Ya](https://www.linkedin.com/in/kusnadi-ya-9276a1317)
+- [Instagram — M_rkus1](https://www.instagram.com/M_rkus1/)
 
 Diperbarui: **15 Desember 2026**.

@@ -2,7 +2,7 @@
 title = 'Kebijakan privasi'
 description = 'Pencarian lokal, simpan bacaan, hosting, dan tautan eksternal di MrKarir AI.'
 +++
-**Pengelola dan penanggung jawab:** Kusnadi Ya. Situs: [mrkarirai.web.id](https://mrkarirai.web.id/). Pertanyaan dan permintaan koreksi dapat disampaikan melalui [halaman kontak](/kontak/). Diperbarui: **15 Desember 2026**.
+**Pengelola dan penanggung jawab:** Kusnadi Ya, Ogan Komering Ilir, Sumatera Selatan, Indonesia. Situs: [mrkarirai.web.id](https://mrkarirai.web.id/). Pertanyaan dan permintaan koreksi dapat disampaikan melalui [halaman kontak](/kontak/). Diperbarui: **15 Desember 2026**.
 
 Versi 15 Desember 2026. Pengelola: Kusnadi Ya.
 

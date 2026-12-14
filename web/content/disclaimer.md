@@ -2,7 +2,7 @@
 title = "Disclaimer"
 description = "Penjelasan batas informasi, contoh, tautan, dan hasil penggunaan MrKarir AI."
 +++
-**MrKarir AI** dikelola oleh **Kusnadi Ya**, pengembang independen. Publikasi ini menyediakan panduan edukasi umum tentang persiapan karier, CV, surat lamaran, wawancara, keterampilan kerja, dan pencarian kerja yang lebih teliti.
+**MrKarir AI** dikelola oleh **Kusnadi Ya**, pengembang independen di Ogan Komering Ilir, Sumatera Selatan. Publikasi ini menyediakan panduan edukasi umum tentang persiapan karier, CV, surat lamaran, wawancara, keterampilan kerja, dan pencarian kerja yang lebih teliti.
 
 ## Informasi umum dan contoh
 

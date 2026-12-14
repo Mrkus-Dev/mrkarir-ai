@@ -2,7 +2,7 @@
 title = "Ketentuan Penggunaan"
 description = "Ketentuan membaca dan menggunakan konten MrKarir AI, dikelola Kusnadi Ya."
 +++
-Situs **mrkarirai.web.id (MrKarir AI)** dikelola **Kusnadi Ya**, pengembang independen. Halaman ini menjelaskan penggunaan konten dan fitur situs. Berlaku sejak **15 Desember 2026**.
+Situs **mrkarirai.web.id (MrKarir AI)** dikelola **Kusnadi Ya**, pengembang independen di Ogan Komering Ilir, Sumatera Selatan, Indonesia. Halaman ini menjelaskan penggunaan konten dan fitur situs. Berlaku sejak **15 Desember 2026**.
 
 ## Tujuan penggunaan
 
