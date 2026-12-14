@@ -36,11 +36,22 @@ $location = queryText('location');
 $remote = ($_GET['remote'] ?? '') === '1';
 
 try {
+    $quota = RateLimit::consume((string) Config::get('API_RATE_FILE', PROJECT_ROOT . '/storage/cache/api-quota.json'), (int) Config::get('API_RATE_LIMIT', 60));
+    if (!$quota['allowed']) {
+        http_response_code(429);
+        header('Retry-After: ' . $quota['retry_after']);
+        echo json_encode(['error' => 'Batas permintaan API tercapai']);
+        exit;
+    }
     $repository = new JobRepository(Database::connect(PROJECT_ROOT));
     $total = $repository->count($query, $location, $remote);
     $data = $repository->search($query, $location, $remote, $limit, ($page - 1) * $limit);
     echo json_encode([
-        'data' => $data,
+        'data' => array_map(static function(array $row): array {
+            $row['is_demo'] = str_starts_with((string) ($row['source_name'] ?? ''), 'Demo');
+            if ($row['is_demo']) $row['apply_url'] = null;
+            return $row;
+        }, $data),
         'meta' => ['page' => $page, 'limit' => $limit, 'total' => $total],
     ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
 } catch (Throwable $error) {

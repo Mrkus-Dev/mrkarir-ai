@@ -14,7 +14,13 @@ if ($schema === false || $seed === false) {
 }
 
 $pdo->exec($schema);
-$pdo->exec($seed);
+if (in_array('--demo', $argv, true)) {
+    if (Config::get('APP_ENV', 'local') === 'production') {
+        fwrite(STDERR, "Data demo tidak diizinkan pada produksi.\n");
+        exit(1);
+    }
+    $pdo->exec($seed);
+}
 
 $count = (int) $pdo->query('SELECT COUNT(*) FROM jobs')->fetchColumn();
-echo "Database siap. Total lowongan demo: {$count}\n";
+echo "Database siap. Total baris lowongan: {$count}\n";

@@ -7,6 +7,7 @@ define('PROJECT_ROOT', dirname(__DIR__));
 require_once PROJECT_ROOT . '/src/Config.php';
 require_once PROJECT_ROOT . '/src/Database.php';
 require_once PROJECT_ROOT . '/src/JobRepository.php';
+require_once PROJECT_ROOT . '/src/RateLimit.php';
 
 Config::load(PROJECT_ROOT);
 

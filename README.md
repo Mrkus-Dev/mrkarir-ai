@@ -25,7 +25,7 @@ Proyek ini belum dirilis sebagai layanan produksi. Fitur dan struktur aplikasi d
 - Pagination
 - Penyembunyian otomatis lowongan kedaluwarsa
 - Validasi API key
-- Rate limiting: perlu implementasi dan verifikasi pada source publik ini
+- Global API rate limit per menit menggunakan file lock (bukan per pengguna)
 - Prepared statements
 - Pengujian terhadap SQL injection
 - Dokumentasi dasar proyek
@@ -59,7 +59,7 @@ Fondasi keamanan yang sudah diterapkan atau diuji:
 
 - Prepared statements untuk query database
 - Pemeriksaan API key
-- Pembatasan permintaan API dan HTTP 429: belum diverifikasi pada source publik ini
+- Kuota global API dan HTTP 429; uji CI diperlukan
 - Pengujian input terhadap SQL injection
 - Pemisahan konfigurasi rahasia melalui file environment
 
@@ -70,7 +70,7 @@ Fondasi keamanan yang sudah diterapkan atau diuji:
 - [x] Fondasi MVP
 - [x] Daftar, detail, pencarian, filter, dan pagination
 - [x] Validasi API key
-- [ ] Rate limiting pada source publik
+- [x] Implementasi rate limit global pada source publik
 - [x] Pengujian dasar aplikasi
 - [x] Repositori publik proyek
 - [ ] Publikasi source code yang sudah diaudit
@@ -121,3 +121,10 @@ MrKarir AI tidak mendukung lowongan palsu, penipuan rekrutmen, pengumpulan data 
 ## Lisensi
 
 Lisensi belum ditetapkan. Seluruh hak atas source code tetap dimiliki pengembang sampai file lisensi resmi ditambahkan.
+
+## Menjalankan lokal
+```sh
+php scripts/init_db.php --demo
+php -S 127.0.0.1:8000 -t public
+```
+Tanpa --demo, init hanya membuat schema. Data demo tidak boleh ditambahkan pada APP_ENV=production; data demo yang sudah tersimpan perlu dipisahkan sebelum deployment. API global fixed-window menggunakan API_RATE_LIMIT (default 60/minute), bukan per-IP, dan tidak menyimpan identitas pengguna. Storage cache harus writable dan tidak berada di document root. CI mencakup unit test kuota dan HTTP server lokal. Belum ada integrasi sumber resmi atau verifikasi produksi.

@@ -13,3 +13,7 @@ jobs:
         run: find public src scripts tests -name '*.php' -print0 | xargs -0 -n1 php -l
       - name: Smoke test isolated database
         run: php tests/smoke.php
+      - name: Rate limit unit test
+        run: php tests/rate.php
+      - name: HTTP integration test
+        run: python3 tests/http_test.py

@@ -28,14 +28,11 @@ final class Config
 
     public static function get(string $key, mixed $default = null): mixed
     {
-        if (array_key_exists($key, self::$values)) {
-            return self::$values[$key];
-        }
         if (array_key_exists($key, $_ENV)) {
             return $_ENV[$key];
         }
 
         $environmentValue = getenv($key);
-        return $environmentValue === false ? $default : $environmentValue;
+        return $environmentValue === false ? (self::$values[$key] ?? $default) : $environmentValue;
     }
 }
