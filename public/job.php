@@ -21,11 +21,11 @@ if ($job === null) {
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title><?= h($job['title']) ?> • MrKarir AI</title>
+    <title><?= h($job['title']) ?> • KarirScope</title>
     <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="hero compact"><nav><a href="index.php">← Kembali</a><strong>MrKarir AI</strong></nav></header>
+<header class="hero compact"><nav><a href="index.php">← Kembali</a><strong>KarirScope</strong></nav></header>
 <main class="container detail-page">
     <article class="job-detail">
         <span class="job-type"><?= h($job['employment_type']) ?></span>
@@ -37,7 +37,11 @@ if ($job === null) {
         <h2>Persyaratan</h2>
         <p><?= nl2br(h($job['requirements'] ?: 'Lihat informasi pada sumber resmi.')) ?></p>
         <p class="source">Sumber: <?= h($job['source_name'] ?: 'Tidak tersedia') ?></p>
-        <a class="apply" href="<?= h($job['apply_url']) ?>" rel="noopener noreferrer">Buka sumber lamaran</a>
+        <?php if (str_starts_with((string) ($job['source_name'] ?? ''), 'Demo')): ?>
+        <div class="warning">Data simulasi, bukan lowongan nyata. Tautan lamaran dinonaktifkan.</div>
+        <?php elseif (($apply = safeApplyUrl($job['apply_url'])) !== null): ?>
+        <a class="apply" href="<?= h($apply) ?>" rel="noopener noreferrer">Buka sumber lamaran</a>
+        <?php else: ?><p>Tautan HTTPS tidak tersedia.</p><?php endif; ?>
         <div class="warning">Verifikasi perusahaan dan jangan membayar biaya rekrutmen yang mencurigakan.</div>
     </article>
 </main>

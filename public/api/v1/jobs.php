@@ -15,6 +15,11 @@ if ($_SERVER['REQUEST_METHOD'] !== 'GET') {
 require dirname(__DIR__, 3) . '/src/bootstrap.php';
 
 $expectedKey = (string) Config::get('API_KEY', '');
+if (Config::get('APP_ENV', 'local') === 'production' && ($expectedKey === '' || $expectedKey === 'change-this-before-production')) {
+    http_response_code(503);
+    echo json_encode(['error' => 'API belum dikonfigurasi']);
+    exit;
+}
 if ($expectedKey !== '' && $expectedKey !== 'change-this-before-production') {
     $providedKey = (string) ($_SERVER['HTTP_X_API_KEY'] ?? '');
     if (!hash_equals($expectedKey, $providedKey)) {
@@ -25,9 +30,9 @@ if ($expectedKey !== '' && $expectedKey !== 'change-this-before-production') {
 }
 
 $limit = min(50, max(1, filter_input(INPUT_GET, 'limit', FILTER_VALIDATE_INT) ?: 20));
-$page = max(1, filter_input(INPUT_GET, 'page', FILTER_VALIDATE_INT) ?: 1);
-$query = trim((string) ($_GET['q'] ?? ''));
-$location = trim((string) ($_GET['location'] ?? ''));
+$page = min(100000, max(1, filter_input(INPUT_GET, 'page', FILTER_VALIDATE_INT) ?: 1));
+$query = queryText('q');
+$location = queryText('location');
 $remote = ($_GET['remote'] ?? '') === '1';
 
 try {

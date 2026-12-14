@@ -1,10 +1,10 @@
-# MrKarir AI Indonesia
+# KarirScope (formerly MrKarir AI Indonesia)
 
 Portal informasi lowongan kerja berbasis web yang sedang dikembangkan untuk membantu pencari kerja menemukan lowongan dengan lebih mudah, cepat, dan aman.
 
 ## Status Proyek
 
-**MVP / dalam pengembangan aktif.**
+**MVP / dalam pengembangan aktif.** Data seed adalah simulasi, bukan lowongan terverifikasi. Domain, bot, dan path database lama tetap digunakan untuk kompatibilitas.
 
 Proyek ini belum dirilis sebagai layanan produksi. Fitur dan struktur aplikasi dapat berubah selama proses pengembangan.
 
@@ -25,14 +25,14 @@ Proyek ini belum dirilis sebagai layanan produksi. Fitur dan struktur aplikasi d
 - Pagination
 - Penyembunyian otomatis lowongan kedaluwarsa
 - Validasi API key
-- Rate limiting dengan respons HTTP 429
+- Rate limiting: perlu implementasi dan verifikasi pada source publik ini
 - Prepared statements
 - Pengujian terhadap SQL injection
 - Dokumentasi dasar proyek
 
 ## Hasil Pengujian
 
-Hasil pengujian terakhir yang dicatat:
+Hasil pengujian historis yang dicatat (bukan hasil CI terbaru):
 
 | Hasil | Jumlah |
 |---|---:|
@@ -59,8 +59,7 @@ Fondasi keamanan yang sudah diterapkan atau diuji:
 
 - Prepared statements untuk query database
 - Pemeriksaan API key
-- Pembatasan permintaan API
-- Respons HTTP 429 ketika batas permintaan terlampaui
+- Pembatasan permintaan API dan HTTP 429: belum diverifikasi pada source publik ini
 - Pengujian input terhadap SQL injection
 - Pemisahan konfigurasi rahasia melalui file environment
 
@@ -70,7 +69,8 @@ Fondasi keamanan yang sudah diterapkan atau diuji:
 
 - [x] Fondasi MVP
 - [x] Daftar, detail, pencarian, filter, dan pagination
-- [x] Validasi API key dan rate limiting
+- [x] Validasi API key
+- [ ] Rate limiting pada source publik
 - [x] Pengujian dasar aplikasi
 - [x] Repositori publik proyek
 - [ ] Publikasi source code yang sudah diaudit

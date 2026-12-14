@@ -24,3 +24,17 @@ function excerpt(mixed $value, int $limit = 170): string
 
     return strlen($text) > $limit ? substr($text, 0, $limit - 3) . '...' : $text;
 }
+
+function queryText(string $key): string
+{
+    $value = $_GET[$key] ?? '';
+    return is_string($value) ? substr(trim($value), 0, 200) : '';
+}
+
+function safeApplyUrl(mixed $value): ?string
+{
+    if (!is_string($value) || filter_var($value, FILTER_VALIDATE_URL) === false) return null;
+    $parts = parse_url($value);
+    if (($parts['scheme'] ?? '') !== 'https' || empty($parts['host']) || isset($parts['user']) || isset($parts['pass'])) return null;
+    return $value;
+}

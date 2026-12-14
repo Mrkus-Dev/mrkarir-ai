@@ -1,6 +1,6 @@
 INSERT INTO sources (name, url, is_official)
-VALUES ('Demo MrKarir AI', 'https://mrkarirai.web.id', 1)
-ON CONFLICT(name) DO NOTHING;
+VALUES ('Demo MrKarir AI', 'https://mrkarirai.web.id', 0)
+ON CONFLICT(name) DO UPDATE SET is_official = 0;
 
 INSERT INTO jobs (
     source_id, title, company, location, is_remote, employment_type,
