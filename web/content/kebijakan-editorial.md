@@ -2,6 +2,8 @@
 title = 'Kebijakan editorial'
 description = 'Keaslian konten, rujukan, AI, ilustrasi, koreksi, dan keterbukaan iklan.'
 +++
+**Pengelola dan penanggung jawab:** Kusnadi Ya. Situs: [mrkarirai.web.id](https://mrkarirai.web.id/). Pertanyaan dan permintaan koreksi dapat disampaikan melalui [halaman kontak](/kontak/). Diperbarui: **15 Desember 2026**.
+
 ## Jenis artikel
 
 Seratus artikel awal adalah panduan ringkas orisinal, bukan salinan artikel media dan bukan 100 lowongan yang dinyatakan aktif. Formatnya memuat konteks, langkah, contoh latihan, risiko salah penerapan, dan tindakan belajar.

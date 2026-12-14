@@ -2,6 +2,8 @@
 title = 'Kebijakan privasi'
 description = 'Pencarian lokal, simpan bacaan, hosting, dan tautan eksternal di MrKarir AI.'
 +++
+**Pengelola dan penanggung jawab:** Kusnadi Ya. Situs: [mrkarirai.web.id](https://mrkarirai.web.id/). Pertanyaan dan permintaan koreksi dapat disampaikan melalui [halaman kontak](/kontak/). Diperbarui: **15 Desember 2026**.
+
 Versi 15 Desember 2026. Pengelola: Kusnadi Ya.
 
 ## Pencarian dan simpanan
@@ -21,3 +23,7 @@ Versi ini tidak memasang AdSense, pelacak analitik tambahan, formulir unggah CV,
 Tautan ke portal resmi, dokumentasi, dan GitHub mengikuti kebijakan masing-masing. Laporan GitHub bersifat publik. Jangan mengirim dokumen sensitif melalui kanal laporan.
 
 Untuk pertanyaan, lihat [kontak](/kontak/). Pengelola tidak menyimpan salinan terpusat dari daftar bacaan yang hanya berada pada perangkat pengguna.
+
+## Preferensi dan riwayat bacaan
+
+Mode terang/gelap dan maksimal 30 alamat artikel terakhir disimpan menggunakan localStorage pada perangkat. Riwayat dipakai untuk fitur lanjut membaca, bukan analitik pengunjung, dan tidak dikirim ke pengelola. Hapus melalui [Riwayat Bacaan](/riwayat/) atau pengaturan data situs di browser. Tombol Salin Tautan memakai clipboard setelah ditekan; Cetak / PDF membuka dialog cetak browser. Tidak ada pengiriman otomatis ke media sosial.

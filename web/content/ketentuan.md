@@ -1,21 +1,29 @@
 +++
-title = 'Ketentuan dan disclaimer'
-description = 'Batas penggunaan panduan karier, contoh latihan, dan sumber eksternal MrKarir AI.'
+title = "Ketentuan Penggunaan"
+description = "Ketentuan membaca dan menggunakan konten MrKarir AI, dikelola Kusnadi Ya."
 +++
-MrKarir AI menyediakan panduan umum. Artikel tidak menggantikan pengumuman resmi, SOP organisasi, pelatihan kerja, nasihat profesional yang disesuaikan, atau keputusan pihak perekrut.
+Situs **mrkarirai.web.id (MrKarir AI)** dikelola **Kusnadi Ya**, pengembang independen. Halaman ini menjelaskan penggunaan konten dan fitur situs. Berlaku sejak **15 Desember 2026**.
 
-## Akurasi dan hasil
+## Tujuan penggunaan
 
-Contoh kerja dan angka di artikel bersifat ilustratif kecuali dinyatakan lain. Tidak ada jaminan CV lolos ATS, diterima bekerja, memperoleh sertifikasi, atau mendapat penghasilan pada tenggat tertentu.
+Konten tersedia sebagai bahan belajar dan persiapan. Sesuaikan penerapannya dengan kebutuhan, kemampuan, serta ketentuan penyelenggara atau tempat kerja. Periksa [Disclaimer](/disclaimer/) sebelum memakai informasi untuk keputusan penting.
 
-Sumber eksternal dapat berubah. Periksa jadwal, syarat, dan status melalui penyelenggara. Tautan bukan pernyataan kerja sama atau dukungan dari lembaga yang dirujuk.
+## Hak konten dan atribusi
+
+Naskah dan infografik yang disusun untuk situs tidak otomatis boleh disalin penuh hanya karena dapat diakses publik. Kutipan sewajarnya perlu atribusi dan tautan ke sumber. Untuk penerbitan ulang, penggunaan komersial, atau laporan hak cipta, hubungi [pengelola](/kontak/). Nama, merek, dan karya pihak luar tetap milik pemilik masing-masing.
 
 ## Penggunaan yang bertanggung jawab
 
-Gunakan data sintetis ketika mengerjakan latihan. Jangan menjalankan perubahan pada sistem kerja, mengoperasikan alat, atau membagikan informasi internal tanpa izin dan pelatihan yang diperlukan.
+Jangan menggunakan situs untuk penipuan, penyamaran sebagai pengelola, penyebaran data pribadi, spam, atau akses sistem tanpa izin. Gunakan data contoh dalam latihan; jangan unggah dokumen rahasia melalui laporan publik.
 
-MrKarir AI tidak menerima pembayaran lamaran dan bukan perwakilan perusahaan yang mungkin ditautkan. Pengguna tidak boleh menyalahgunakan situs untuk penipuan, pengumpulan data tanpa izin, atau menyamar sebagai pengelola.
+## Fitur dan layanan luar
 
-## Konten dan koreksi
+Pencarian, penyimpanan bacaan, dan preferensi perangkat dapat bergantung pada browser. Simpanan lokal tidak tersinkron antarperangkat. Tautan eksternal mengikuti ketentuan pihak tersebut. Layanan dapat berubah atau tidak tersedia sementara.
 
-Naskah serta infografik asli disusun untuk situs ini; akses publik tidak otomatis memberikan lisensi penyalinan penuh. Bila menemukan kesalahan, gunakan [kontak dan koreksi](/kontak/). Perubahan dapat dilihat pada [repository](https://github.com/Mrkus-Dev/mrkarir-ai).
+## Informasi hasil dan pembayaran
+
+Situs tidak menjamin hasil seleksi, peluang program, atau pendapatan. Situs belum menyediakan pembayaran dan tidak meminta biaya pendaftaran program atau lamaran. Pihak yang mengaku mewakili situs perlu diperiksa melalui [kanal kontak](/kontak/).
+
+## Perubahan dan koreksi
+
+Perubahan kebijakan dipublikasikan pada halaman ini dengan tanggal pembaruan. Laporan kesalahan dapat diajukan melalui [Kontak dan Koreksi](/kontak/). Penjelasan data perangkat dan penyedia hosting ada dalam [Kebijakan Privasi](/privasi/).

@@ -1,19 +1,34 @@
 +++
-title = 'Tentang MrKarir AI'
-description = 'Portal panduan persiapan karier Indonesia yang dikelola Kusnadi Ya.'
+title = "Tentang Kami"
+description = "Mengenal MrKarir AI, misi dan pengelolanya, Kusnadi Ya."
 +++
-**MrKarir AI Indonesia** membantu pembaca menyiapkan CV, lamaran, wawancara, dan keterampilan kerja melalui panduan praktis berbahasa Indonesia. Slogan kami: **Teman tumbuh kariermu**.
+**MrKarir AI** adalah publikasi independen berbahasa Indonesia yang membahas persiapan karier, CV, surat lamaran, wawancara, keterampilan kerja, dan pencarian kerja yang lebih teliti. Kami membantu pembaca memahami topik, menemukan rujukan, dan mencoba langkah yang masuk akal dengan sumber daya yang tersedia.
 
-Pengelola: **Kusnadi Ya**, dengan kredit pembuat **M_rkus1**. Minat dan latar kerja pengelola mencakup jaringan TI, otomasi, serta operasional logistik. Profil tersedia di [GitHub Mrkus-Dev](https://github.com/Mrkus-Dev).
+## Pengelola dan penanggung jawab
 
-## Apa yang tersedia
+**Kusnadi Ya** adalah pengembang independen, pembangun otomasi AI, dan teknisi TI. Minat dan keterampilannya mencakup jaringan komputer, HTML, copywriting, SEO, otomasi, serta pengelolaan informasi digital. Ia juga memiliki pengalaman operasional logistik dan pemeriksaan data penerimaan barang.
 
-Versi ini memuat 100 artikel panduan orisinal dalam 10 kategori. Setiap artikel memiliki infografik ringkasan, contoh, dan latihan. Materi disusun dengan bantuan AI; seluruh bantuan AI tetap dapat mengandung kekeliruan. Koreksi dan pemeriksaan sumber diperlukan untuk informasi yang memengaruhi keputusan.
+Pengalaman tersebut menjadi bekal untuk menyusun panduan yang dekat dengan kebutuhan belajar dan kerja. Isi situs tetap perlu dibaca sesuai konteks; pengalaman pribadi pengelola bukan pengganti ketentuan resmi lembaga atau perusahaan.
 
-Artikel bukan pengumuman lowongan aktif. Halaman [sumber lowongan](/lowongan/) mengarahkan pembaca ke kanal resmi agar jadwal, syarat, serta status diperiksa langsung.
+Nama kreator yang digunakan: **M_rkus1**. Peran pengelola mencakup pengembangan situs, pengelolaan konten, serta penanganan masukan dan koreksi.
 
-## Batas layanan
+## Misi kami
 
-MrKarir AI bukan perusahaan perekrut dan tidak memungut biaya lamaran. Situs tidak menjamin penerimaan kerja atau penghasilan. Chat AI interaktif, unggah CV, pembayaran, dan integrasi notifikasi belum diaktifkan pada versi ini.
+- Menjelaskan informasi dengan bahasa yang mudah diikuti.
+- Menyediakan contoh dan latihan yang dapat dicoba tanpa mengarang pengalaman atau hasil.
+- Memisahkan panduan umum dari pengumuman program atau lowongan tertentu.
+- Menautkan sumber untuk membantu pembaca memeriksa informasi.
 
-MrKarir AI dan PeluangKu adalah dua situs dengan isi berbeda. PeluangKu membahas pendidikan dan usaha; situs ini berfokus pada persiapan serta kebiasaan karier.
+## Identitas dua publikasi
+
+[MrKarir AI](https://mrkarirai.web.id/) berfokus pada persiapan dan keterampilan karier. [PeluangKu](https://peluangku.web.id/) membahas pendidikan, keterampilan, serta usaha kecil. Keduanya dikelola Kusnadi Ya dengan tujuan editorial dan isi yang berbeda.
+
+## Transparansi konten
+
+Konten dapat disusun dengan bantuan AI. Contoh, infografik, dan latihan bersifat edukatif; tanggal terbit tidak berarti semua program yang dirujuk sedang dibuka. Kami menerima laporan kesalahan melalui [Kontak](/kontak/) dan menjelaskan prosesnya dalam [Kebijakan Editorial](/kebijakan-editorial/).
+
+## Profil publik pengelola
+
+- [GitHub — Mrkus-Dev](https://github.com/Mrkus-Dev)
+
+Diperbarui: **15 Desember 2026**.
