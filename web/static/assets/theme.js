@@ -1,0 +1,1 @@
+(() => { 'use strict'; try { const p=localStorage.getItem('mrkarir-theme'); if(p==='dark'||p==='light')document.documentElement.dataset.theme=p; else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'; }catch(_){} })();

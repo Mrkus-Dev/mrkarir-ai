@@ -11,7 +11,7 @@ assert all(n==10 for n in manifest['categories'].values()) and len(manifest['cat
 for key in ['url','title','image','sha256']:
  assert len({a[key] for a in articles})==100, f'Duplicate {key}'
 assert min(a['words'] for a in articles)>=155
-for name in ['index.html','404.html','sitemap.xml','robots.txt','index.xml','index.json','_headers','_redirects','assets/site.css','assets/site.js','tentang/index.html','privasi/index.html','ketentuan/index.html','kontak/index.html','lowongan/index.html','sumber/index.html']:
+for name in ['index.html','404.html','sitemap.xml','robots.txt','index.xml','index.json','_headers','_redirects','assets/site.css','assets/site.js','tentang/index.html','privasi/index.html','ketentuan/index.html', 'disclaimer/index.html', 'redaksi/index.html', 'riwayat/index.html', 'assets/theme.js','kontak/index.html','lowongan/index.html','sumber/index.html']:
  assert (root/name).is_file(),name
 index=json.loads((root/'index.json').read_text());assert len(index)==100
 assert {i['url'] for i in index}=={a['url'] for a in articles}
