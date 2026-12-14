@@ -1,0 +1,11 @@
+public/
+.tools/
+.cache/
+.hugo_build.lock
+resources/
+__pycache__/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.log

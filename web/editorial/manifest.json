@@ -1,0 +1,1278 @@
+{
+  "publication_date": "2026-12-15",
+  "count": 100,
+  "categories": {
+    "cv": 10,
+    "lamaran": 10,
+    "wawancara": 10,
+    "cari-kerja": 10,
+    "keamanan": 10,
+    "administrasi": 10,
+    "digital": 10,
+    "logistik": 10,
+    "belajar": 10,
+    "karier": 10
+  },
+  "articles": [
+    {
+      "url": "/cv/cv-pertama-lulusan-sma/",
+      "title": "Menyusun CV pertama untuk lulusan SMA",
+      "category": "cv",
+      "words": 195,
+      "image": "/images/cv-pertama-lulusan-sma.svg",
+      "sha256": "67b5f44db7c7147cdbe47d708d610dbea8b64beb5a5182784be7a607d147cb25",
+      "references": [
+        {
+          "name": "CareerOneStop — Resume Writing Guide",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/cv/ringkasan-profil-cv/",
+      "title": "Menulis ringkasan profil CV yang memberi informasi",
+      "category": "cv",
+      "words": 195,
+      "image": "/images/ringkasan-profil-cv.svg",
+      "sha256": "90e633ec7ea2bd11558a37884bda0bda09c6d40216680c17afd66bc6c99c48ba",
+      "references": [
+        {
+          "name": "CareerOneStop — Resume Writing Guide",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/cv/pengalaman-dengan-hasil/",
+      "title": "Mengubah daftar tugas menjadi pengalaman yang jelas",
+      "category": "cv",
+      "words": 195,
+      "image": "/images/pengalaman-dengan-hasil.svg",
+      "sha256": "1ce95a6935812f2b08ec758090b37e13a5d0428feac343479492404a6efa5c43",
+      "references": [
+        {
+          "name": "CareerOneStop — Resume Writing Guide",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/cv/kata-kunci-cv/",
+      "title": "Memilih kata kunci CV tanpa menumpuk istilah",
+      "category": "cv",
+      "words": 190,
+      "image": "/images/kata-kunci-cv.svg",
+      "sha256": "ecea7bcdb21085207aa0a603d6cb2c4839fb9ed0c8bedda1b2d1642853565761",
+      "references": [
+        {
+          "name": "CareerOneStop — Resume Writing Guide",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/cv/format-cv-terbaca/",
+      "title": "Memeriksa apakah format CV mudah dibaca",
+      "category": "cv",
+      "words": 202,
+      "image": "/images/format-cv-terbaca.svg",
+      "sha256": "60a2846add2acafee3b4975bf6eb4f6d51a46e2a74eeb7244d6a55e8f6d371b5",
+      "references": [
+        {
+          "name": "CareerOneStop — Resume Writing Guide",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/cv/keterampilan-dengan-bukti/",
+      "title": "Menulis keterampilan dengan bukti pemakaian",
+      "category": "cv",
+      "words": 181,
+      "image": "/images/keterampilan-dengan-bukti.svg",
+      "sha256": "b932e858e93f4cf1c3dd572093d0387b5a307f9f0e21cd9b8d5e159547ef5f0d",
+      "references": [
+        {
+          "name": "CareerOneStop — Resume Writing Guide",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/cv/riwayat-pendidikan-jujur/",
+      "title": "Menuliskan pendidikan yang selesai dan belum selesai",
+      "category": "cv",
+      "words": 190,
+      "image": "/images/riwayat-pendidikan-jujur.svg",
+      "sha256": "7539f299e470502ffc6295117ff9500f5cc664186e070d9c8feda75340b05757",
+      "references": [
+        {
+          "name": "CareerOneStop — Resume Writing Guide",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/cv/sertifikat-di-cv/",
+      "title": "Memilih sertifikat yang layak ditampilkan di CV",
+      "category": "cv",
+      "words": 191,
+      "image": "/images/sertifikat-di-cv.svg",
+      "sha256": "d2cef14b29fd70e8fd51989ef22362f8e893b4b3c1373fa8f4061e3faa9ed52f",
+      "references": [
+        {
+          "name": "CareerOneStop — Resume Writing Guide",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/cv/nama-file-cv/",
+      "title": "Menamai dan mengelola versi file CV",
+      "category": "cv",
+      "words": 184,
+      "image": "/images/nama-file-cv.svg",
+      "sha256": "57a639865da0530d468e4384b8c22015fb5e8a71a96289ab784f341429297997",
+      "references": [
+        {
+          "name": "CareerOneStop — Resume Writing Guide",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/cv/audit-cv-sebelum-kirim/",
+      "title": "Checklist CV sebelum menekan kirim",
+      "category": "cv",
+      "words": 181,
+      "image": "/images/audit-cv-sebelum-kirim.svg",
+      "sha256": "5c53e152a94c725743f64c73323896fa17447883c4ac0fe549b3a69fa3c81929",
+      "references": [
+        {
+          "name": "CareerOneStop — Resume Writing Guide",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/lamaran/membaca-iklan-lowongan/",
+      "title": "Membaca iklan lowongan sebelum menulis lamaran",
+      "category": "lamaran",
+      "words": 190,
+      "image": "/images/membaca-iklan-lowongan.svg",
+      "sha256": "ae9cd04009f0572dc154cfb607d3ff9ffca7ab9ce5ae920fb6110597bc05d952",
+      "references": [
+        {
+          "name": "CareerOneStop — Cover letters",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx"
+        }
+      ]
+    },
+    {
+      "url": "/lamaran/pembuka-surat-lamaran/",
+      "title": "Menulis pembuka surat lamaran yang langsung jelas",
+      "category": "lamaran",
+      "words": 184,
+      "image": "/images/pembuka-surat-lamaran.svg",
+      "sha256": "87bd57407a88d9093d5424225beb5612018f96d94ffda73d1f10633b0bca5f74",
+      "references": [
+        {
+          "name": "CareerOneStop — Cover letters",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx"
+        }
+      ]
+    },
+    {
+      "url": "/lamaran/isi-surat-dengan-bukti/",
+      "title": "Mengisi surat lamaran dengan dua bukti relevan",
+      "category": "lamaran",
+      "words": 190,
+      "image": "/images/isi-surat-dengan-bukti.svg",
+      "sha256": "ab395dbddda3f7d69838ddac385f1d423106ca01891690bb8c04951b8b1772b5",
+      "references": [
+        {
+          "name": "CareerOneStop — Cover letters",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx"
+        }
+      ]
+    },
+    {
+      "url": "/lamaran/email-lamaran-profesional/",
+      "title": "Mengirim email lamaran dengan isi dan lampiran rapi",
+      "category": "lamaran",
+      "words": 184,
+      "image": "/images/email-lamaran-profesional.svg",
+      "sha256": "726e0925f7b649599d07c86ee192e5bb1d33699b94d901fa2bcced4c9555fe62",
+      "references": [
+        {
+          "name": "CareerOneStop — Cover letters",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx"
+        }
+      ]
+    },
+    {
+      "url": "/lamaran/lamaran-lewat-formulir/",
+      "title": "Mengisi formulir lamaran tanpa kehilangan konsistensi",
+      "category": "lamaran",
+      "words": 185,
+      "image": "/images/lamaran-lewat-formulir.svg",
+      "sha256": "c5865ab7ef1e353cf5d9fca81894f93fe7482912e7e23db73da2b5b2a28947f3",
+      "references": [
+        {
+          "name": "CareerOneStop — Cover letters",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx"
+        }
+      ]
+    },
+    {
+      "url": "/lamaran/follow-up-lamaran/",
+      "title": "Menulis follow-up lamaran yang sopan",
+      "category": "lamaran",
+      "words": 175,
+      "image": "/images/follow-up-lamaran.svg",
+      "sha256": "1a1751d6a7749f917c3c6f56389d2e7abec189975d5390fdcfe9698a4b54d070",
+      "references": [
+        {
+          "name": "CareerOneStop — Cover letters",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx"
+        }
+      ]
+    },
+    {
+      "url": "/lamaran/lamaran-lintas-bidang/",
+      "title": "Menjelaskan perpindahan bidang dalam lamaran",
+      "category": "lamaran",
+      "words": 184,
+      "image": "/images/lamaran-lintas-bidang.svg",
+      "sha256": "5fe05c27126ba9766a3a708581071b53b58968bb9a88fadebe8560df5e46b0f9",
+      "references": [
+        {
+          "name": "CareerOneStop — Cover letters",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx"
+        }
+      ]
+    },
+    {
+      "url": "/lamaran/lampiran-yang-diminta/",
+      "title": "Memilih lampiran lamaran sesuai kebutuhan",
+      "category": "lamaran",
+      "words": 181,
+      "image": "/images/lampiran-yang-diminta.svg",
+      "sha256": "d7092e327aac55c5bbfb648aa6f38e1011703addd70c3c60fd4b23e40bb1bc41",
+      "references": [
+        {
+          "name": "CareerOneStop — Cover letters",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx"
+        }
+      ]
+    },
+    {
+      "url": "/lamaran/penutup-surat-lamaran/",
+      "title": "Menutup surat lamaran tanpa janji berlebihan",
+      "category": "lamaran",
+      "words": 165,
+      "image": "/images/penutup-surat-lamaran.svg",
+      "sha256": "2232fa66fe0f6b3e827d080f4a890b66fb84a56f9ffbe6de5916dc4fba3cebcc",
+      "references": [
+        {
+          "name": "CareerOneStop — Cover letters",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx"
+        }
+      ]
+    },
+    {
+      "url": "/lamaran/arsip-lamaran-terkirim/",
+      "title": "Membuat arsip lamaran agar tindak lanjut teratur",
+      "category": "lamaran",
+      "words": 180,
+      "image": "/images/arsip-lamaran-terkirim.svg",
+      "sha256": "665c298641a651f29a7aa99f4a75c74cafa6e0339e8d90d42c4b08b6303e3503",
+      "references": [
+        {
+          "name": "CareerOneStop — Cover letters",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx"
+        }
+      ]
+    },
+    {
+      "url": "/wawancara/perkenalan-wawancara/",
+      "title": "Menyiapkan perkenalan singkat saat wawancara",
+      "category": "wawancara",
+      "words": 188,
+      "image": "/images/perkenalan-wawancara.svg",
+      "sha256": "d1882ea217dfe1148fbd8e22215c35b25af0a2a91b075723875d4845883f8c2d",
+      "references": [
+        {
+          "name": "CareerOneStop — Get ready to interview",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/wawancara/jawaban-star/",
+      "title": "Memakai STAR untuk menjelaskan pengalaman nyata",
+      "category": "wawancara",
+      "words": 187,
+      "image": "/images/jawaban-star.svg",
+      "sha256": "2b9096f959b69ecc902d538a74867540d923d23c1573adb96b5f52c7be034586",
+      "references": [
+        {
+          "name": "CareerOneStop — Get ready to interview",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/wawancara/kelebihan-dengan-contoh/",
+      "title": "Menjawab pertanyaan kelebihan dengan contoh",
+      "category": "wawancara",
+      "words": 185,
+      "image": "/images/kelebihan-dengan-contoh.svg",
+      "sha256": "c906191843a8b88b7f61eeccac2037b0c16223820cbf57d919306977eb55ee0f",
+      "references": [
+        {
+          "name": "CareerOneStop — Get ready to interview",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/wawancara/kekurangan-dan-perbaikan/",
+      "title": "Membahas kekurangan dengan rencana perbaikan",
+      "category": "wawancara",
+      "words": 182,
+      "image": "/images/kekurangan-dan-perbaikan.svg",
+      "sha256": "7134d76e60cd877fbe0ce2889b12f34f33546cb1cb311f848f5dd05321c00253",
+      "references": [
+        {
+          "name": "CareerOneStop — Get ready to interview",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/wawancara/alasan-pindah-kerja/",
+      "title": "Menjelaskan alasan pindah kerja secara profesional",
+      "category": "wawancara",
+      "words": 186,
+      "image": "/images/alasan-pindah-kerja.svg",
+      "sha256": "c719e61a8e6f997fddb56619b3060699974f8c41e4b6bb0aa7a44a52037e90aa",
+      "references": [
+        {
+          "name": "CareerOneStop — Get ready to interview",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/wawancara/pertanyaan-untuk-pewawancara/",
+      "title": "Menyiapkan pertanyaan yang membantu menilai posisi",
+      "category": "wawancara",
+      "words": 178,
+      "image": "/images/pertanyaan-untuk-pewawancara.svg",
+      "sha256": "3cda5f33413f969ba9a9cef395cb513a66b9527089b3ca720e09ddc2f656824c",
+      "references": [
+        {
+          "name": "CareerOneStop — Get ready to interview",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/wawancara/persiapan-wawancara-video/",
+      "title": "Menguji perangkat sebelum wawancara video",
+      "category": "wawancara",
+      "words": 186,
+      "image": "/images/persiapan-wawancara-video.svg",
+      "sha256": "b49b70d16687bc8b622fff7f00335effa5fbbc67ec3cf0034c6471d1fdacf27b",
+      "references": [
+        {
+          "name": "CareerOneStop — Virtual interviews",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Interview/virtual-interviews.aspx"
+        }
+      ]
+    },
+    {
+      "url": "/wawancara/menjawab-saat-belum-tahu/",
+      "title": "Menjawab pertanyaan ketika belum mengetahui jawabannya",
+      "category": "wawancara",
+      "words": 183,
+      "image": "/images/menjawab-saat-belum-tahu.svg",
+      "sha256": "96185a6d1d11656e19846ca187e7926f95535f37233840e92eb5dab0c83eceb2",
+      "references": [
+        {
+          "name": "CareerOneStop — Get ready to interview",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/wawancara/simulasi-wawancara/",
+      "title": "Membuat simulasi wawancara yang menghasilkan masukan",
+      "category": "wawancara",
+      "words": 186,
+      "image": "/images/simulasi-wawancara.svg",
+      "sha256": "384ee1a205e4f70ec7f975098e57ea274c472d57177cd413e4bdc3e537d869f6",
+      "references": [
+        {
+          "name": "CareerOneStop — Get ready to interview",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/wawancara/catatan-setelah-wawancara/",
+      "title": "Mencatat hasil wawancara untuk langkah berikutnya",
+      "category": "wawancara",
+      "words": 186,
+      "image": "/images/catatan-setelah-wawancara.svg",
+      "sha256": "4563b2cc89e1ccb420f3fef75237f45a2d6ce535f4b1c755a363681928964f06",
+      "references": [
+        {
+          "name": "CareerOneStop — Get ready to interview",
+          "url": "https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true"
+        }
+      ]
+    },
+    {
+      "url": "/cari-kerja/target-posisi-realistis/",
+      "title": "Memilih target posisi berdasarkan bukti kemampuan",
+      "category": "cari-kerja",
+      "words": 185,
+      "image": "/images/target-posisi-realistis.svg",
+      "sha256": "7459eff2e073b50a474acd4d2cafb56aa44d82f0d820f956cf2232ccbccb356f",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/cari-kerja/jadwal-mencari-kerja/",
+      "title": "Menyusun jadwal pencarian kerja yang bisa dipertahankan",
+      "category": "cari-kerja",
+      "words": 188,
+      "image": "/images/jadwal-mencari-kerja.svg",
+      "sha256": "7e27300964b85705a7645b6c266c37955bfcbdacf544a52910c8b7c5c4ff297a",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/cari-kerja/riset-perusahaan/",
+      "title": "Melakukan riset perusahaan sebelum melamar",
+      "category": "cari-kerja",
+      "words": 187,
+      "image": "/images/riset-perusahaan.svg",
+      "sha256": "7f09fd728a6b863277b18188be37955b1963a89595e2bb5cef5fe082fd408515",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/cari-kerja/kanal-resmi-karirhub/",
+      "title": "Menggunakan kanal resmi untuk mencari informasi kerja",
+      "category": "cari-kerja",
+      "words": 192,
+      "image": "/images/kanal-resmi-karirhub.svg",
+      "sha256": "1630e4487de9e266378105975333de778b981076e8e3e9e03dc53ef189d7fbb5",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/cari-kerja/membandingkan-dua-lowongan/",
+      "title": "Membandingkan dua lowongan secara terstruktur",
+      "category": "cari-kerja",
+      "words": 186,
+      "image": "/images/membandingkan-dua-lowongan.svg",
+      "sha256": "de74dc132407eb9c31e97a0508936c91c402b4efb672f8e9e81ae553a9bbc707",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/cari-kerja/menilai-kerja-remote/",
+      "title": "Membaca kebutuhan kerja remote secara realistis",
+      "category": "cari-kerja",
+      "words": 190,
+      "image": "/images/menilai-kerja-remote.svg",
+      "sha256": "b320cc949df5b5059aff33ac3fa95fbc0714e582dcaf753912218da42c5d8ac6",
+      "references": [
+        {
+          "name": "FTC — Job scams",
+          "url": "https://consumer.ftc.gov/articles/job-scams"
+        }
+      ]
+    },
+    {
+      "url": "/cari-kerja/networking-profesional/",
+      "title": "Memulai percakapan profesional tanpa meminta pekerjaan langsung",
+      "category": "cari-kerja",
+      "words": 188,
+      "image": "/images/networking-profesional.svg",
+      "sha256": "896f0d769d3461e90b0d6f3c43e19155adc2c5d789a0718500cf524111e0f23d",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/cari-kerja/persiapan-job-fair/",
+      "title": "Menyiapkan kunjungan job fair agar lebih terarah",
+      "category": "cari-kerja",
+      "words": 186,
+      "image": "/images/persiapan-job-fair.svg",
+      "sha256": "418b39a9b3d1cb5eba58adb00ca7790abc72c881781cea50ffebcf84ac21dabb",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/cari-kerja/membaca-penolakan-lamaran/",
+      "title": "Menggunakan penolakan lamaran sebagai bahan evaluasi",
+      "category": "cari-kerja",
+      "words": 194,
+      "image": "/images/membaca-penolakan-lamaran.svg",
+      "sha256": "eeda9c858838e8df8b9241530babb526c6e7f8966abf6bddfc4cb8c7e9512724",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/cari-kerja/rencana-lamaran-tujuh-hari/",
+      "title": "Rencana tujuh hari untuk merapikan proses lamaran",
+      "category": "cari-kerja",
+      "words": 192,
+      "image": "/images/rencana-lamaran-tujuh-hari.svg",
+      "sha256": "e00b2c8e3967252c37be183dafb9dc27a6d7e7c60eb3d87081c041f71f52ba54",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/keamanan/cek-domain-perekrut/",
+      "title": "Memeriksa domain perekrut sebelum membagikan data",
+      "category": "keamanan",
+      "words": 196,
+      "image": "/images/cek-domain-perekrut.svg",
+      "sha256": "8c0ea621e4179494e24b61084e9e6cb2b37c48d2ad70fa4530dc9c19069531c6",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/keamanan/rekrutmen-meminta-uang/",
+      "title": "Menanggapi permintaan uang dalam proses rekrutmen",
+      "category": "keamanan",
+      "words": 198,
+      "image": "/images/rekrutmen-meminta-uang.svg",
+      "sha256": "52021761c12464c634b39e6a70438466051f8a18e7d3759482f3e86a6bb1de22",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/keamanan/tugas-online-deposit/",
+      "title": "Mengenali pola tugas online yang meminta deposit",
+      "category": "keamanan",
+      "words": 200,
+      "image": "/images/tugas-online-deposit.svg",
+      "sha256": "cf91da75e5910713b1323d32419c7b2dd62d33d7fc87c6ed0842f8bff011d206",
+      "references": [
+        {
+          "name": "FTC — Task scams",
+          "url": "https://consumer.ftc.gov/consumer-alerts/2025/08/how-spot-avoid-task-scams"
+        }
+      ]
+    },
+    {
+      "url": "/keamanan/otp-untuk-pelamar/",
+      "title": "Mengapa OTP tidak perlu diberikan kepada perekrut",
+      "category": "keamanan",
+      "words": 202,
+      "image": "/images/otp-untuk-pelamar.svg",
+      "sha256": "75781122bbd8bfbb553e6fb27358667a5eeacb5e6b6a8d2925e3d53bc102b1a3",
+      "references": [
+        {
+          "name": "Google Account Help — Verifikasi dua langkah",
+          "url": "https://support.google.com/accounts/answer/185839"
+        }
+      ]
+    },
+    {
+      "url": "/keamanan/akun-email-lamaran/",
+      "title": "Menyiapkan akun email untuk kegiatan lamaran",
+      "category": "keamanan",
+      "words": 190,
+      "image": "/images/akun-email-lamaran.svg",
+      "sha256": "1da182ce5b5d571eb5f9c4b61cb1c841cefc1698421bd5fbcc6bc4fef2752d11",
+      "references": [
+        {
+          "name": "Google Account Help — Verifikasi dua langkah",
+          "url": "https://support.google.com/accounts/answer/185839"
+        }
+      ]
+    },
+    {
+      "url": "/keamanan/dokumen-pribadi-lamaran/",
+      "title": "Membatasi dokumen pribadi yang dibagikan saat melamar",
+      "category": "keamanan",
+      "words": 185,
+      "image": "/images/dokumen-pribadi-lamaran.svg",
+      "sha256": "e10ece7762aec92872412a7fab115588c4ee270e8fcc1ac9d3b9bac3fc7933a6",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/keamanan/lampiran-aplikasi-perekrut/",
+      "title": "Memeriksa lampiran dan aplikasi dari pesan perekrut",
+      "category": "keamanan",
+      "words": 194,
+      "image": "/images/lampiran-aplikasi-perekrut.svg",
+      "sha256": "6a9c5eeecb86f0055a50be83d9908a8bbab8de26d5e2236880d9a5cb662a2a88",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/keamanan/lowongan-di-grup-publik/",
+      "title": "Memeriksa lowongan yang dibagikan di grup publik",
+      "category": "keamanan",
+      "words": 196,
+      "image": "/images/lowongan-di-grup-publik.svg",
+      "sha256": "24bb41452f5efd2175b69055e5d66da1ba9a219703a5d1a0f3e0566c150981f7",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/keamanan/menyimpan-bukti-penipuan/",
+      "title": "Merapikan bukti ketika menemui dugaan penipuan kerja",
+      "category": "keamanan",
+      "words": 198,
+      "image": "/images/menyimpan-bukti-penipuan.svg",
+      "sha256": "cf211c1979188ed33c0df443c6d7d1bee8206f2a5cd5ec127336a0f7abd6e1f3",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/keamanan/berbagi-portofolio-aman/",
+      "title": "Membagikan portofolio tanpa membuka seluruh akun",
+      "category": "keamanan",
+      "words": 195,
+      "image": "/images/berbagi-portofolio-aman.svg",
+      "sha256": "a04c73aca139c1de3e54a124df9541f70eb1c82701c5a62f2950761d6ca5f9eb",
+      "references": [
+        {
+          "name": "Kemnaker — Cegah loker palsu",
+          "url": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan"
+        }
+      ]
+    },
+    {
+      "url": "/administrasi/tabel-rekap-teratur/",
+      "title": "Membuat tabel rekap yang mudah diperiksa",
+      "category": "administrasi",
+      "words": 185,
+      "image": "/images/tabel-rekap-teratur.svg",
+      "sha256": "ba21d73b2dbc27dab95af2d82cd68f525a7fc2ecda6c742a48bae72dacc6778e",
+      "references": [
+        {
+          "name": "Microsoft — Basic tasks in Excel",
+          "url": "https://support.microsoft.com/en-us/excel/basic-tasks-in-excel"
+        }
+      ]
+    },
+    {
+      "url": "/administrasi/rumus-sum-dasar/",
+      "title": "Memeriksa penjumlahan dengan SUM di spreadsheet",
+      "category": "administrasi",
+      "words": 196,
+      "image": "/images/rumus-sum-dasar.svg",
+      "sha256": "6b484d03a0ca9bea0c7d34451ecef749bd75cc231679fd952a3c37bbe13279c5",
+      "references": [
+        {
+          "name": "Microsoft — SUM function",
+          "url": "https://support.microsoft.com/en-us/excel/functions/sum-function"
+        }
+      ]
+    },
+    {
+      "url": "/administrasi/sort-tanpa-merusak-data/",
+      "title": "Mengurutkan data tanpa memisahkan pasangan informasinya",
+      "category": "administrasi",
+      "words": 195,
+      "image": "/images/sort-tanpa-merusak-data.svg",
+      "sha256": "de5c8c70df2ed72ebac40ded461c8551a4f5ef713cb75ef5f5214172b8e910d7",
+      "references": [
+        {
+          "name": "Microsoft — Sort data in a range or table",
+          "url": "https://support.microsoft.com/en-us/excel/sort-data-in-a-range-or-table-in-excel"
+        }
+      ]
+    },
+    {
+      "url": "/administrasi/filter-data-untuk-pemeriksaan/",
+      "title": "Menggunakan filter untuk memeriksa bagian data",
+      "category": "administrasi",
+      "words": 188,
+      "image": "/images/filter-data-untuk-pemeriksaan.svg",
+      "sha256": "53486c0328e982c7deee961b1d9f19cbf9bf96b323a6ed4e8140de0956cd164a",
+      "references": [
+        {
+          "name": "Microsoft — Filter data in a range or table",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel"
+        }
+      ]
+    },
+    {
+      "url": "/administrasi/kode-dengan-nol-depan/",
+      "title": "Menjaga kode yang memiliki nol di depan",
+      "category": "administrasi",
+      "words": 198,
+      "image": "/images/kode-dengan-nol-depan.svg",
+      "sha256": "1b8a76315a7f3b6cf61ede75847ed23101f37c43f3b045b4da15a76e3d4db869",
+      "references": [
+        {
+          "name": "Microsoft — Basic tasks in Excel",
+          "url": "https://support.microsoft.com/en-us/excel/basic-tasks-in-excel"
+        }
+      ]
+    },
+    {
+      "url": "/administrasi/tanggal-konsisten-di-tabel/",
+      "title": "Menjaga konsistensi tanggal pada rekap data",
+      "category": "administrasi",
+      "words": 186,
+      "image": "/images/tanggal-konsisten-di-tabel.svg",
+      "sha256": "2b8365f8f4f230e1a15a0cefc708b98d010b1a4f73f091f2fa5ed3856dd3d23d",
+      "references": [
+        {
+          "name": "Microsoft — Basic tasks in Excel",
+          "url": "https://support.microsoft.com/en-us/excel/basic-tasks-in-excel"
+        }
+      ]
+    },
+    {
+      "url": "/administrasi/checklist-kelengkapan-berkas/",
+      "title": "Membuat checklist kelengkapan berkas",
+      "category": "administrasi",
+      "words": 180,
+      "image": "/images/checklist-kelengkapan-berkas.svg",
+      "sha256": "1381a13ec7b7ae30ff9fe2e017df11dee0721a2f430e1afcb69baa209497a4d7",
+      "references": [
+        {
+          "name": "Microsoft — Basic tasks in Excel",
+          "url": "https://support.microsoft.com/en-us/excel/basic-tasks-in-excel"
+        }
+      ]
+    },
+    {
+      "url": "/administrasi/notulen-rapat-singkat/",
+      "title": "Menulis notulen yang menonjolkan keputusan",
+      "category": "administrasi",
+      "words": 180,
+      "image": "/images/notulen-rapat-singkat.svg",
+      "sha256": "c055e2f2bb1ca195e9291a3ba0fac20c2d78d4cdbcf8aa2bf468d819e7d78e14",
+      "references": [
+        {
+          "name": "Microsoft — Basic tasks in Excel",
+          "url": "https://support.microsoft.com/en-us/excel/basic-tasks-in-excel"
+        }
+      ]
+    },
+    {
+      "url": "/administrasi/penamaan-arsip-kantor/",
+      "title": "Menyusun nama file untuk arsip kerja",
+      "category": "administrasi",
+      "words": 189,
+      "image": "/images/penamaan-arsip-kantor.svg",
+      "sha256": "86744775b48ac5f38db6962125a5421cdec23ee67ac2c9e11ad6278b70fb2699",
+      "references": [
+        {
+          "name": "Microsoft — Basic tasks in Excel",
+          "url": "https://support.microsoft.com/en-us/excel/basic-tasks-in-excel"
+        }
+      ]
+    },
+    {
+      "url": "/administrasi/laporan-harian-jelas/",
+      "title": "Menyusun laporan harian yang mudah ditindaklanjuti",
+      "category": "administrasi",
+      "words": 188,
+      "image": "/images/laporan-harian-jelas.svg",
+      "sha256": "c3fbdde0da8f3da7f9256731f8e1c7d20affe21e0bf936553a2d0883056c3e17",
+      "references": [
+        {
+          "name": "Microsoft — Basic tasks in Excel",
+          "url": "https://support.microsoft.com/en-us/excel/basic-tasks-in-excel"
+        }
+      ]
+    },
+    {
+      "url": "/digital/halaman-html-pertama/",
+      "title": "Membuat halaman HTML sederhana sebagai latihan karier digital",
+      "category": "digital",
+      "words": 191,
+      "image": "/images/halaman-html-pertama.svg",
+      "sha256": "1acdb2fac6a245909d5d575ab747636f30388de5ecefa533021255c59f838349",
+      "references": [
+        {
+          "name": "MDN — Your first website",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website"
+        }
+      ]
+    },
+    {
+      "url": "/digital/css-untuk-keterbacaan/",
+      "title": "Menggunakan CSS untuk memperjelas isi halaman",
+      "category": "digital",
+      "words": 188,
+      "image": "/images/css-untuk-keterbacaan.svg",
+      "sha256": "85750c585286a52cdc1c646c4954d74b05c15cf0c0ce4bd11e526d02a03d3a93",
+      "references": [
+        {
+          "name": "MDN — Getting started with CSS",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Getting_started"
+        }
+      ]
+    },
+    {
+      "url": "/digital/readme-proyek/",
+      "title": "Menulis README yang membantu orang mencoba proyek",
+      "category": "digital",
+      "words": 188,
+      "image": "/images/readme-proyek.svg",
+      "sha256": "5a33ab98a54637f6b7dfefd6617d35f107f613bed7f23f234b4117bd21146053",
+      "references": [
+        {
+          "name": "GitHub Docs — About README files",
+          "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+        }
+      ]
+    },
+    {
+      "url": "/digital/commit-yang-jelas/",
+      "title": "Membuat catatan commit yang menjelaskan perubahan",
+      "category": "digital",
+      "words": 186,
+      "image": "/images/commit-yang-jelas.svg",
+      "sha256": "d1ce3bfa5371ffed89c929bb76178e21b92cf73cabfb73b1c01093079e865125",
+      "references": [
+        {
+          "name": "GitHub Docs — Hello World",
+          "url": "https://docs.github.com/en/get-started/using-github/hello-world"
+        }
+      ]
+    },
+    {
+      "url": "/digital/branch-dan-review/",
+      "title": "Menggunakan branch untuk meninjau perubahan proyek",
+      "category": "digital",
+      "words": 183,
+      "image": "/images/branch-dan-review.svg",
+      "sha256": "784b469942662f3f65b8e2e5fdc1460305537c35877387825939c0481d2fe082",
+      "references": [
+        {
+          "name": "GitHub Docs — Hello World",
+          "url": "https://docs.github.com/en/get-started/using-github/hello-world"
+        }
+      ]
+    },
+    {
+      "url": "/digital/skrip-python-untuk-rekap/",
+      "title": "Merancang skrip rekap sederhana sebelum menulis banyak kode",
+      "category": "digital",
+      "words": 197,
+      "image": "/images/skrip-python-untuk-rekap.svg",
+      "sha256": "a00b8606ec9a541d73ed2867deb97a9c0e46ee077761707dca6687b280b66950",
+      "references": [
+        {
+          "name": "Python — Tutorial",
+          "url": "https://docs.python.org/3/tutorial/"
+        }
+      ]
+    },
+    {
+      "url": "/digital/belajar-csv/",
+      "title": "Memahami CSV sebelum mengimpor data kerja",
+      "category": "digital",
+      "words": 200,
+      "image": "/images/belajar-csv.svg",
+      "sha256": "949c44ebf5831b0ab1e72f64bc9d4574efc6ec8c29cfab1b3097f5fa3b7469b2",
+      "references": [
+        {
+          "name": "Python — CSV file reading and writing",
+          "url": "https://docs.python.org/3/library/csv.html"
+        }
+      ]
+    },
+    {
+      "url": "/digital/ai-untuk-draft-lamaran/",
+      "title": "Memakai AI untuk draft lamaran tanpa mengarang pengalaman",
+      "category": "digital",
+      "words": 193,
+      "image": "/images/ai-untuk-draft-lamaran.svg",
+      "sha256": "518489f81ba365f671186eaefc58fe0f5ca8d231a63b53d47e11ca9844bfcbff",
+      "references": [
+        {
+          "name": "MDN — Your first website",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website"
+        }
+      ]
+    },
+    {
+      "url": "/digital/rancangan-workflow-n8n/",
+      "title": "Merancang workflow n8n dari proses yang sudah jelas",
+      "category": "digital",
+      "words": 192,
+      "image": "/images/rancangan-workflow-n8n.svg",
+      "sha256": "0a4ee450bb0ccd5fcac09f09449572bc84ae493e351facc06131d2e1674b8959",
+      "references": [
+        {
+          "name": "n8n — Build your first workflow",
+          "url": "https://docs.n8n.io/build-your-first-workflow.md"
+        }
+      ]
+    },
+    {
+      "url": "/digital/portofolio-otomasi/",
+      "title": "Menampilkan proyek otomasi dengan bukti dan batas",
+      "category": "digital",
+      "words": 190,
+      "image": "/images/portofolio-otomasi.svg",
+      "sha256": "02f94c313e4a2d29b7ebc3c846568b811fe286f17d031aa2ce12adf90dd0da52",
+      "references": [
+        {
+          "name": "n8n — Build your first workflow",
+          "url": "https://docs.n8n.io/build-your-first-workflow.md"
+        }
+      ]
+    },
+    {
+      "url": "/logistik/peran-checker-inbound/",
+      "title": "Memahami tanggung jawab data checker inbound",
+      "category": "logistik",
+      "words": 195,
+      "image": "/images/peran-checker-inbound.svg",
+      "sha256": "a48d28b993b039bd21d78b32239f620fd66040be8efb9db1082d3d5615778c35",
+      "references": []
+    },
+    {
+      "url": "/logistik/mencatat-selisih-penerimaan/",
+      "title": "Mencatat selisih penerimaan dengan konteks lengkap",
+      "category": "logistik",
+      "words": 185,
+      "image": "/images/mencatat-selisih-penerimaan.svg",
+      "sha256": "298def3ddab20376129853394b32ecd856be664913d64e29fb3761dd1822b8a5",
+      "references": []
+    },
+    {
+      "url": "/logistik/stock-opname-latihan/",
+      "title": "Mempersiapkan latihan pencatatan stock opname",
+      "category": "logistik",
+      "words": 185,
+      "image": "/images/stock-opname-latihan.svg",
+      "sha256": "68fd42e0247019b8b237a88835b462844dd46a4be8a4cde78a0b9522ce1d16ec",
+      "references": []
+    },
+    {
+      "url": "/logistik/satuan-barang/",
+      "title": "Membedakan unit, dus, dan paket pada pencatatan",
+      "category": "logistik",
+      "words": 183,
+      "image": "/images/satuan-barang.svg",
+      "sha256": "09ec23888989a778616f2877ea31a1f20a50dc694a026b9ae036c582797d7603",
+      "references": []
+    },
+    {
+      "url": "/logistik/label-barcode-dan-data/",
+      "title": "Membedakan barcode dari informasi produk yang dirujuknya",
+      "category": "logistik",
+      "words": 197,
+      "image": "/images/label-barcode-dan-data.svg",
+      "sha256": "79826d55b0e9105017a19a1cf9868bb9e9c0769142ccf866c5b1487f11ffb0d9",
+      "references": [
+        {
+          "name": "GS1 — Barcodes and GTIN",
+          "url": "https://support.gs1.org/support/solutions/articles/43000734104-which-barcodes-are-used-to-represent-gtins-"
+        }
+      ]
+    },
+    {
+      "url": "/logistik/serah-terima-shift/",
+      "title": "Menulis serah terima shift yang dapat ditindaklanjuti",
+      "category": "logistik",
+      "words": 188,
+      "image": "/images/serah-terima-shift.svg",
+      "sha256": "f862019096e4a1364284bcf19132a9bd8415f0ae21ce1aa159eb90e8fb6c50eb",
+      "references": []
+    },
+    {
+      "url": "/logistik/laporan-barang-rusak/",
+      "title": "Mendokumentasikan temuan kerusakan sesuai prosedur",
+      "category": "logistik",
+      "words": 189,
+      "image": "/images/laporan-barang-rusak.svg",
+      "sha256": "af9a91375487be86cd02454d7583919075106b0fcab6354e02d678f3ca620b3b",
+      "references": []
+    },
+    {
+      "url": "/logistik/rekonsiliasi-dokumen/",
+      "title": "Mencocokkan dua daftar dokumen operasional",
+      "category": "logistik",
+      "words": 182,
+      "image": "/images/rekonsiliasi-dokumen.svg",
+      "sha256": "166579a9641958570e3a92edbdd81de51eaaae917ed40136bc192f21141492b6",
+      "references": []
+    },
+    {
+      "url": "/logistik/glosarium-gudang/",
+      "title": "Membangun glosarium istilah operasional untuk pemula",
+      "category": "logistik",
+      "words": 178,
+      "image": "/images/glosarium-gudang.svg",
+      "sha256": "c54ccc8aebad17b57fef01942cfd89570304d8df00f7b4d285964518a778eed1",
+      "references": []
+    },
+    {
+      "url": "/logistik/portofolio-data-logistik/",
+      "title": "Membuat portofolio data logistik tanpa membocorkan perusahaan",
+      "category": "logistik",
+      "words": 193,
+      "image": "/images/portofolio-data-logistik.svg",
+      "sha256": "388d0ac701f99b332731f8eb9842b91b8c5115d12abc86cb703d3e6b90bcc5e2",
+      "references": []
+    },
+    {
+      "url": "/belajar/memilih-skill-pertama/",
+      "title": "Memilih satu keterampilan untuk dipelajari lebih dulu",
+      "category": "belajar",
+      "words": 196,
+      "image": "/images/memilih-skill-pertama.svg",
+      "sha256": "a362af220c9a5f61affa6e29fdc2b94199184100003766d738c126e939aa0a22",
+      "references": []
+    },
+    {
+      "url": "/belajar/rencana-belajar-mingguan/",
+      "title": "Membuat rencana belajar mingguan yang terukur",
+      "category": "belajar",
+      "words": 190,
+      "image": "/images/rencana-belajar-mingguan.svg",
+      "sha256": "d769ab2a73eb28627eb4827eb7cc3f485abe9f939bf79c6225bfb4c7cf500803",
+      "references": []
+    },
+    {
+      "url": "/belajar/belajar-dengan-proyek/",
+      "title": "Mengubah materi kursus menjadi proyek latihan",
+      "category": "belajar",
+      "words": 187,
+      "image": "/images/belajar-dengan-proyek.svg",
+      "sha256": "7220c1d27cb7cd37159302a83b74a7c5612a928a8f4cf2d48fac84b710a8357b",
+      "references": []
+    },
+    {
+      "url": "/belajar/catatan-belajar-ringkas/",
+      "title": "Menulis catatan belajar yang bisa dipakai kembali",
+      "category": "belajar",
+      "words": 187,
+      "image": "/images/catatan-belajar-ringkas.svg",
+      "sha256": "e7aaa61cbf5288736d4479712eaea7105e749eb7a11ea9206f30e36fc92ef214",
+      "references": []
+    },
+    {
+      "url": "/belajar/menguji-pemahaman/",
+      "title": "Menguji pemahaman tanpa melihat tutorial",
+      "category": "belajar",
+      "words": 190,
+      "image": "/images/menguji-pemahaman.svg",
+      "sha256": "36bcb40edfd1d41c4f3fe3bd5f920db85567f7cc5428c5ce3fb66b3f485c7b6b",
+      "references": []
+    },
+    {
+      "url": "/belajar/memilih-pelatihan-vokasi/",
+      "title": "Memeriksa pelatihan vokasi sebelum mendaftar",
+      "category": "belajar",
+      "words": 183,
+      "image": "/images/memilih-pelatihan-vokasi.svg",
+      "sha256": "f2518ca2f8f4a6df7e832855f4673599f911e744fba9333e89e97386dd8c1ea9",
+      "references": [
+        {
+          "name": "Kemnaker — Skillhub",
+          "url": "https://skillhub.kemnaker.go.id/"
+        }
+      ]
+    },
+    {
+      "url": "/belajar/jurnal-kesalahan-latihan/",
+      "title": "Membuat jurnal kesalahan agar latihan lebih terarah",
+      "category": "belajar",
+      "words": 187,
+      "image": "/images/jurnal-kesalahan-latihan.svg",
+      "sha256": "c35aa34ba1e5c647eff735e642a49ec9f08ea6689fb9cfb34b9760e184b82779",
+      "references": []
+    },
+    {
+      "url": "/belajar/meminta-bantuan-belajar/",
+      "title": "Meminta bantuan dengan pertanyaan yang mudah dijawab",
+      "category": "belajar",
+      "words": 191,
+      "image": "/images/meminta-bantuan-belajar.svg",
+      "sha256": "4ff535174c3956af9019b06cf64afa9d2f6344bf4245fc9a3f8c2cfdbc585acc",
+      "references": []
+    },
+    {
+      "url": "/belajar/menilai-kemajuan-skill/",
+      "title": "Menilai kemajuan keterampilan lewat hasil kerja",
+      "category": "belajar",
+      "words": 191,
+      "image": "/images/menilai-kemajuan-skill.svg",
+      "sha256": "f4cd60fdf4591f725e132b7b73e032c03bfc077b6bc2fc632a93cc2df3a2165e",
+      "references": []
+    },
+    {
+      "url": "/belajar/dokumentasi-proyek-belajar/",
+      "title": "Mendokumentasikan proses belajar untuk portofolio",
+      "category": "belajar",
+      "words": 190,
+      "image": "/images/dokumentasi-proyek-belajar.svg",
+      "sha256": "81c3238fa93fd70cbd7efbc86bd4c526a19750898b1ade0e2a0486b9cba863a3",
+      "references": []
+    },
+    {
+      "url": "/karier/hari-pertama-kerja/",
+      "title": "Menyiapkan hari pertama kerja dengan pertanyaan tepat",
+      "category": "karier",
+      "words": 193,
+      "image": "/images/hari-pertama-kerja.svg",
+      "sha256": "418edc5c7fc3a16d7230b1ae83ca7858e5b7be6190c0f622e7b723be0911bcda",
+      "references": []
+    },
+    {
+      "url": "/karier/menerima-instruksi/",
+      "title": "Memastikan instruksi kerja dipahami sebelum bertindak",
+      "category": "karier",
+      "words": 185,
+      "image": "/images/menerima-instruksi.svg",
+      "sha256": "4313c57fbf3242233640eb465fd4b56043ddb23ce61e426515210aebeee808e8",
+      "references": []
+    },
+    {
+      "url": "/karier/prioritas-tugas/",
+      "title": "Menyusun prioritas ketika beberapa tugas datang bersamaan",
+      "category": "karier",
+      "words": 190,
+      "image": "/images/prioritas-tugas.svg",
+      "sha256": "7924e24c2d829871d61d8a54069c2b422322271e53ecb3b1662e0e6d9a934892",
+      "references": []
+    },
+    {
+      "url": "/karier/melaporkan-kendala/",
+      "title": "Melaporkan kendala kerja dengan informasi yang cukup",
+      "category": "karier",
+      "words": 186,
+      "image": "/images/melaporkan-kendala.svg",
+      "sha256": "ff42e5ed704f699facbe5ec4b1ee7c377b6be9b6f77062fcf8b875c321dc29e6",
+      "references": []
+    },
+    {
+      "url": "/karier/memberi-update-progres/",
+      "title": "Memberi pembaruan progres tanpa menunggu tugas selesai",
+      "category": "karier",
+      "words": 191,
+      "image": "/images/memberi-update-progres.svg",
+      "sha256": "0d5770ab3f5d77832ee39415bf635684061c4ea00fcc7eac651637cb7e20e1b4",
+      "references": []
+    },
+    {
+      "url": "/karier/menerima-masukan/",
+      "title": "Mengubah masukan kerja menjadi langkah perbaikan",
+      "category": "karier",
+      "words": 193,
+      "image": "/images/menerima-masukan.svg",
+      "sha256": "c058d3115f7b7707ae0e96bd48312f5629b2daac9f8231ed133a43c8001767b0",
+      "references": []
+    },
+    {
+      "url": "/karier/batas-komunikasi-profesional/",
+      "title": "Menjaga komunikasi profesional pada kanal kerja",
+      "category": "karier",
+      "words": 186,
+      "image": "/images/batas-komunikasi-profesional.svg",
+      "sha256": "9c7fdde2b04f75ec9a02b976f8c2f9156cd71ac5689f31f144d05bb98d746768",
+      "references": []
+    },
+    {
+      "url": "/karier/belajar-prosedur-baru/",
+      "title": "Mempelajari prosedur baru tanpa mengandalkan ingatan saja",
+      "category": "karier",
+      "words": 184,
+      "image": "/images/belajar-prosedur-baru.svg",
+      "sha256": "b205a40cd137bdcd5b7bedc5717963148180a527f529abaa5ad698043bef8749",
+      "references": []
+    },
+    {
+      "url": "/karier/mencatat-pencapaian-kerja/",
+      "title": "Mencatat kontribusi kerja sebagai bahan evaluasi",
+      "category": "karier",
+      "words": 193,
+      "image": "/images/mencatat-pencapaian-kerja.svg",
+      "sha256": "367abe51714c22896ab2f482b2d79c0625070ec0132d630605ee80aa8e51ec77",
+      "references": []
+    },
+    {
+      "url": "/karier/rencana-pengembangan-90-hari/",
+      "title": "Menyusun rencana pengembangan karier 90 hari",
+      "category": "karier",
+      "words": 190,
+      "image": "/images/rencana-pengembangan-90-hari.svg",
+      "sha256": "e67ee3d98b80eabba39067f75d3cf5ff9db200e64daed3d5f8d735e51f400ffd",
+      "references": []
+    }
+  ]
+}

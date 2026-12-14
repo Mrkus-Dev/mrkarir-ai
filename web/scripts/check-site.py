@@ -1,0 +1,47 @@
+"""Check publication contracts, infographic validity, uniqueness and internal links."""
+from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urlsplit, unquote
+import json, re, xml.etree.ElementTree as ET
+root=Path('public')
+manifest=json.loads(Path('editorial/manifest.json').read_text())
+assert manifest['count']==100
+articles=manifest['articles'];assert len(articles)==100
+assert all(n==10 for n in manifest['categories'].values()) and len(manifest['categories'])==10
+for key in ['url','title','image','sha256']:
+ assert len({a[key] for a in articles})==100, f'Duplicate {key}'
+assert min(a['words'] for a in articles)>=155
+for name in ['index.html','404.html','sitemap.xml','robots.txt','index.xml','index.json','_headers','_redirects','assets/site.css','assets/site.js','tentang/index.html','privasi/index.html','ketentuan/index.html','kontak/index.html','lowongan/index.html','sumber/index.html']:
+ assert (root/name).is_file(),name
+index=json.loads((root/'index.json').read_text());assert len(index)==100
+assert {i['url'] for i in index}=={a['url'] for a in articles}
+class Links(HTMLParser):
+ def __init__(self):super().__init__();self.paths=[];self.images=[];self.ids=set();self.canonical=None
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if 'id' in a:self.ids.add(a['id'])
+  if tag=='link' and a.get('rel')=='canonical':self.canonical=a.get('href')
+  if tag=='img':self.images.append(a)
+  for key in ['href','src']:
+   url=a.get(key,'')
+   if url.startswith('/') and not url.startswith('//'):self.paths.append(unquote(urlsplit(url).path).lstrip('/'))
+parsers={};pages=list(root.rglob('*.html'))
+for p in pages:
+ text=p.read_text();assert '<title>' in text,p
+ parser=Links();parser.feed(text);parsers[p]=parser
+ assert parser.canonical and parser.canonical.startswith('https://'),p
+ for path in parser.paths:
+  target=root/path
+  assert target.is_file() or (target/'index.html').is_file(),(p,path)
+ for img in parser.images:assert 'alt' in img and img.get('width') and img.get('height'),(p,img)
+for a in articles:
+ path=root/a['url'].strip('/')/'index.html';assert path.is_file(),a['url']
+ parser=parsers[path]
+ assert any(i.get('src')==a['image'] and i.get('alt') for i in parser.images),a['url']
+ ET.parse(root/a['image'].lstrip('/'))
+ text=path.read_text();assert 'Contoh latihan' in text and 'Coba sekarang' in text,a['url']
+ assert 'JobPosting' not in text
+assert not list(root.rglob('*.php'))
+assert not list(root.rglob('*.sqlite*'))
+assert not list(root.rglob('.env*'))
+print(f'PASS: {len(pages)} HTML pages, 100 distinct articles, 100 SVGs, 10 categories, images/links/canonical/output isolation valid.')

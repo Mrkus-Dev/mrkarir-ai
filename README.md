@@ -128,3 +128,8 @@ php scripts/init_db.php --demo
 php -S 127.0.0.1:8000 -t public
 ```
 Tanpa --demo, init hanya membuat schema. Data demo tidak boleh ditambahkan pada APP_ENV=production; data demo yang sudah tersimpan perlu dipisahkan sebelum deployment. API global fixed-window menggunakan API_RATE_LIMIT (default 60/minute), bukan per-IP, dan tidak menyimpan identitas pengguna. Storage cache harus writable dan tidak berada di document root. CI mencakup unit test kuota dan HTTP server lokal. Belum ada integrasi sumber resmi atau verifikasi produksi.
+
+
+## Website publik dan artikel
+
+Frontend Cloudflare Pages kini disiapkan pada direktori [`web/`](web/README.md), terpisah dari backend PHP ini. Berisi 100 panduan karier orisinal dan 100 infografik, pencarian serta simpanan lokal. Konfigurasi build dan batas fitur dijelaskan di [WEB_DEPLOYMENT.md](docs/WEB_DEPLOYMENT.md). Status domain harus diverifikasi dari deployment aktual; konten panduan bukan lowongan live.

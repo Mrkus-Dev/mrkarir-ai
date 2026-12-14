@@ -1,0 +1,1 @@
+{{- $items := slice -}}{{- range where site.RegularPages "Params.guide" true -}}{{- $items = $items | append (dict "title" .Title "description" .Description "url" .RelPermalink "category" .Section "image" .Params.image) -}}{{- end -}}{{- $items | jsonify -}}

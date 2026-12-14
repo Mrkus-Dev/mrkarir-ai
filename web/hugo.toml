@@ -1,0 +1,15 @@
+baseURL = 'https://mrkarirai.web.id/'
+locale = 'id-ID'
+defaultContentLanguage = 'id'
+title = 'MrKarir AI'
+timeZone = 'Asia/Jakarta'
+enableRobotsTXT = true
+disableKinds = ['taxonomy', 'term']
+summaryLength = 24
+[params]
+  description = 'Panduan CV, lamaran, wawancara, pencarian kerja aman, dan keterampilan digital untuk mempersiapkan karier di Indonesia.'
+  author = 'Kusnadi Ya'
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+[markup.goldmark.renderer]
+  unsafe = false

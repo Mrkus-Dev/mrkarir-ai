@@ -1,0 +1,22 @@
+name: Verify public website
+on:
+  push:
+    branches: [main]
+    paths: ['web/**', '.github/workflows/web-verify.yml']
+  pull_request:
+    paths: ['web/**', '.github/workflows/web-verify.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: web-verify-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and validate public site
+        working-directory: web
+        run: bash build.sh
