@@ -1,0 +1,7 @@
+User-agent: *
+{{ if eq site.BaseURL "https://mrkarirai.web.id/" -}}
+Allow: /
+Sitemap: {{ "sitemap.xml" | absURL }}
+{{ else -}}
+Disallow: /
+{{ end -}}
