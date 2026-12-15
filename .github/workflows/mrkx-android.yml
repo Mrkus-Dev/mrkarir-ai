@@ -1,0 +1,42 @@
+name: Build MRKX Android
+on:
+  push:
+    branches: [main, mrkx-android-20261215]
+    paths: ['android/**', '.github/workflows/mrkx-android.yml']
+  pull_request:
+    paths: ['android/**', '.github/workflows/mrkx-android.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Build and lint
+        working-directory: android
+        run: gradle --no-daemon assembleDebug lintDebug
+      - name: Verify package, signature and checksum
+        run: |
+          set -euo pipefail
+          tools="$ANDROID_HOME/build-tools/35.0.0"
+          apk=android/app/build/outputs/apk/debug/app-debug.apk
+          "$tools/apksigner" verify --verbose "$apk"
+          "$tools/aapt" dump badging "$apk" | sed -n '1p' | grep -F "package: name='id.mrkx.aicontrol'"
+          mkdir release
+          cp "$apk" release/MRKX-AI-Control-0.1.0-debug.apk
+          cd release
+          sha256sum MRKX-AI-Control-0.1.0-debug.apk > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MRKX-AI-Control-0.1.0-debug
+          path: release/
+          if-no-files-found: error
