@@ -45,3 +45,27 @@ assert not list(root.rglob('*.php'))
 assert not list(root.rglob('*.sqlite*'))
 assert not list(root.rglob('.env*'))
 print(f'PASS: {len(pages)} HTML pages, 100 distinct articles, 100 SVGs, 10 categories, images/links/canonical/output isolation valid.')
+
+# Validate the actual crawler output, not just the presence of files.
+base = parsers[root/'index.html'].canonical
+assert base.endswith('/'), ('Invalid homepage canonical', base)
+production = base == 'https://mrkarirai.web.id/'
+ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
+sitemap = ET.parse(root/'sitemap.xml')
+locations = [node.text for node in sitemap.findall('s:url/s:loc', ns)]
+assert locations, 'Empty or invalid sitemap'
+assert len(locations) == len(set(locations)), 'Duplicate sitemap URLs'
+expected = {base.rstrip('/') + a['url'] for a in articles}
+assert expected.issubset(set(locations)), ('Missing article URLs', sorted(expected - set(locations)))
+for a in articles:
+ path = root/a['url'].strip('/')/'index.html'
+ assert parsers[path].canonical == base.rstrip('/') + a['url'], ('Incorrect article canonical', a['url'])
+assert all(url and url.startswith(base) for url in locations), 'Unexpected sitemap host'
+robots = {line.strip() for line in (root/'robots.txt').read_text().splitlines() if line.strip()}
+assert 'User-agent: *' in robots
+if production:
+ assert 'Allow: /' in robots and 'Disallow: /' not in robots, 'Production blocked by robots.txt'
+ assert 'Sitemap: ' + base + 'sitemap.xml' in robots, 'Missing production sitemap directive'
+else:
+ assert 'Disallow: /' in robots, 'Preview crawler restriction missing'
+print('PASS: sitemap article coverage, canonical URLs and robots directives.')
