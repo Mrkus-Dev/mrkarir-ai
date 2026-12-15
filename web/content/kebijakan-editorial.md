@@ -25,3 +25,7 @@ Naskah yang tersimpan di Git melewati pemeriksaan build, jumlah artikel, gambar,
 ## Monetisasi
 
 Versi ini belum mengaktifkan AdSense, afiliasi, atau pembayaran. Jika ditambahkan, iklan serta sponsor harus ditandai dan tidak boleh disamarkan sebagai tombol lamaran atau informasi resmi.
+
+## Foto dan ilustrasi
+
+Foto editorial menggambarkan topik sebagai ilustrasi. Kredit menunjuk ke halaman foto asli dan lisensinya. Infografik panduan menjelaskan langkah latihan.
