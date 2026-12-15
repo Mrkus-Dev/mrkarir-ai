@@ -1,0 +1,4 @@
+<figure class="article-figure">
+  <img src="{{ .photo.src }}" alt="{{ .photo.alt }}" width="{{ .photo.width }}" height="{{ .photo.height }}" decoding="async" {{ if .priority }}fetchpriority="high"{{ else }}loading="lazy"{{ end }}>
+  <figcaption>{{ .photo.caption }} {{ .photo.modified }} Foto oleh {{ .photo.creator }}. <a href="{{ .photo.source }}">Sumber foto</a> · <a href="{{ .photo.licenseurl }}">{{ .photo.license }}</a></figcaption>
+</figure>
