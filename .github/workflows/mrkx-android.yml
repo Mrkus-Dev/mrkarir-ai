@@ -1,7 +1,7 @@
 name: Build MRKX Android
 on:
   push:
-    branches: [main, mrkx-android-20261215]
+    branches: [main, mrkx-android-20261215, mrkx-android-smoke]
     paths: ['android/**', '.github/workflows/mrkx-android.yml']
   pull_request:
     paths: ['android/**', '.github/workflows/mrkx-android.yml']
@@ -11,7 +11,7 @@ permissions:
 jobs:
   apk:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -35,6 +35,19 @@ jobs:
           cp "$apk" release/MRKX-AI-Control-0.1.0-debug.apk
           cd release
           sha256sum MRKX-AI-Control-0.1.0-debug.apk > SHA256SUMS
+      - name: Enable emulator acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Install and launch the APK on Android 15
+        uses: reactivecircus/android-emulator-runner@4c44018e59b437e86cdfc41da381398f93ed8808 # v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          script: python3 android/scripts/emulator-smoke.py release/MRKX-AI-Control-0.1.0-debug.apk
       - uses: actions/upload-artifact@v4
         with:
           name: MRKX-AI-Control-0.1.0-debug
