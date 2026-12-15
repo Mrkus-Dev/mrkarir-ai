@@ -10,15 +10,17 @@
   const cards = [...document.querySelectorAll('[data-card]')], filters = [...document.querySelectorAll('[data-filter]')];
   const search = document.querySelector('#search'), more = document.querySelector('#load-more'), sort = document.querySelector('#sort');
   const cardParent = cards[0]?.parentElement;
-  let filter = 'all', limit = 12;
+  let filter = 'all', limit = 12, previousOrder = '';
   function update() {
     document.querySelectorAll('[data-save]').forEach(b => { const on = saved.has(b.dataset.save); b.hidden = false; b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Tersimpan' : 'Simpan'; });
     const count = document.querySelector('#saved-count'); if (count) count.textContent = String(saved.size);
     const query = (search?.value || '').toLocaleLowerCase('id').trim().split(/\s+/).filter(Boolean);
     const mode = sort?.value || 'latest';
     const ordered = [...cards].sort((a,b) => mode === 'az' ? a.dataset.title.localeCompare(b.dataset.title, 'id') : mode === 'short' ? Number(a.dataset.minutes) - Number(b.dataset.minutes) : Number(b.dataset.date) - Number(a.dataset.date));
+    const order = ordered.map(c => c.dataset.id).join('|');
+    if (cardParent && order !== previousOrder) { ordered.forEach(c => cardParent.append(c)); previousOrder = order; }
     let matches = 0, shown = 0;
-    ordered.forEach(c => { if (cardParent) cardParent.append(c); const category = filter === 'all' || (filter === 'saved' ? saved.has(c.dataset.id) : c.dataset.category === filter); const ok = category && query.every(q => c.dataset.search.includes(q)); if (ok) matches++; c.hidden = !ok || matches > limit; if (!c.hidden) shown++; });
+    ordered.forEach(c => { const category = filter === 'all' || (filter === 'saved' ? saved.has(c.dataset.id) : c.dataset.category === filter); const ok = category && query.every(q => c.dataset.search.includes(q)); if (ok) matches++; c.hidden = !ok || matches > limit; if (!c.hidden) shown++; });
     const label = document.querySelector('#result-count'); if (label && cards.length) label.textContent = `${matches} artikel ditemukan · ${shown} ditampilkan`;
     const empty = document.querySelector('#empty'); if (empty) empty.hidden = matches !== 0;
     if (more) more.hidden = shown >= matches;

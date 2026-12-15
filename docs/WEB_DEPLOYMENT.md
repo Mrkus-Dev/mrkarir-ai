@@ -29,7 +29,7 @@ Konten adalah panduan ringkas; tidak ada lowongan palsu atau klaim semua program
 
 ## Proses editorial berikutnya
 
-Edit `web/editorial/articles.tsv`, jalankan `python3 web/scripts/materialize-editorial.py` dari root, tinjau Markdown/infografik yang berubah, lalu build ulang. Penambahan artikel memerlukan pembaruan kontrak jumlah dalam generator dan checker; jangan menonaktifkan pemeriksaan hanya agar build berhasil.
+Edit `web/editorial/articles.tsv`, jalankan `python3 web/scripts/materialize-editorial.py` dari root, tinjau Markdown/infografik yang berubah, lalu build ulang. 100 artikel awal tetap diperiksa sebagai baseline manifest. Artikel tambahan dapat ditambahkan sebagai Markdown ber-frontmatter `guide=true`, `image`, dan `imageAlt` tanpa mengubah baseline menjadi jumlah tepat 100. Build tetap memeriksa URL, gambar, alt, dan keberadaan semua artikel. Jangan menonaktifkan pemeriksaan hanya agar build berhasil.
 
 Untuk mencegah publikasi tanpa pemeriksaan, pekerjaan konten berikutnya sebaiknya diajukan lewat branch dan review. Tidak ada scheduler yang mengarang fakta, mengambil seluruh artikel orang lain, atau menerbitkan konten baru tanpa sumber.
 

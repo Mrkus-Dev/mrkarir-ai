@@ -13,8 +13,12 @@ for key in ['url','title','image','sha256']:
 assert min(a['words'] for a in articles)>=155
 for name in ['index.html','404.html','sitemap.xml','robots.txt','index.xml','index.json','_headers','_redirects','assets/site.css','assets/site.js','tentang/index.html','privasi/index.html','ketentuan/index.html', 'disclaimer/index.html', 'redaksi/index.html', 'riwayat/index.html', 'assets/theme.js','kontak/index.html','lowongan/index.html','sumber/index.html']:
  assert (root/name).is_file(),name
-index=json.loads((root/'index.json').read_text());assert len(index)==100
-assert {i['url'] for i in index}=={a['url'] for a in articles}
+index=json.loads((root/'index.json').read_text());assert len(index)>=100
+assert {a['url'] for a in articles}.issubset({i['url'] for i in index})
+assert len({i['url'] for i in index})==len(index)
+for item in index:
+ assert (root/item['url'].lstrip('/')/'index.html').is_file(),item['url']
+ assert item.get('image') and (root/item['image'].lstrip('/')).is_file(),item['url']
 class Links(HTMLParser):
  def __init__(self):super().__init__();self.paths=[];self.images=[];self.ids=set();self.canonical=None
  def handle_starttag(self,tag,attrs):
@@ -34,6 +38,9 @@ for p in pages:
   target=root/path
   assert target.is_file() or (target/'index.html').is_file(),(p,path)
  for img in parser.images:assert 'alt' in img and img.get('width') and img.get('height'),(p,img)
+for item in index:
+ parser=parsers[root/item['url'].strip('/')/'index.html']
+ assert any(i.get('src')==item['image'] and i.get('alt') for i in parser.images),item['url']
 for a in articles:
  path=root/a['url'].strip('/')/'index.html';assert path.is_file(),a['url']
  parser=parsers[path]
@@ -44,7 +51,7 @@ for a in articles:
 assert not list(root.rglob('*.php'))
 assert not list(root.rglob('*.sqlite*'))
 assert not list(root.rglob('.env*'))
-print(f'PASS: {len(pages)} HTML pages, 100 distinct articles, 100 SVGs, 10 categories, images/links/canonical/output isolation valid.')
+print(f'PASS: {len(pages)} HTML pages, {len(index)} articles, original 100 SVGs and 10 categories preserved, images/links/canonical/output isolation valid.')
 
 # Validate the actual crawler output, not just the presence of files.
 base = parsers[root/'index.html'].canonical

@@ -1,0 +1,19 @@
+name: Verify STB persistence tools
+on:
+  push:
+    branches: [main]
+    paths: ['ops/stb/**', '.github/workflows/stb-checks.yml']
+  pull_request:
+    paths: ['ops/stb/**', '.github/workflows/stb-checks.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check syntax and safe file operations
+        run: |
+          python3 -m py_compile ops/stb/persist.py
+          python3 -m unittest discover -s ops/stb -p 'test_*.py' -v
