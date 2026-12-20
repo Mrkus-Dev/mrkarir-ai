@@ -1,0 +1,307 @@
+{
+ "/belajar/belajar-dengan-proyek/": {
+  "label": "GitHub Docs · Menjelaskan proyek melalui README",
+  "link": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+  "note": "Lihat bagian tentang tujuan proyek dan petunjuk untuk pembaca pertama."
+ },
+ "/belajar/catatan-belajar-ringkas/": {
+  "label": "The Learning Scientists · Strategi belajar",
+  "link": "https://www.learningscientists.org/downloadable-materials",
+  "note": "Pilih satu strategi dan uji kembali pemahamanmu setelah jeda."
+ },
+ "/belajar/dokumentasi-proyek-belajar/": {
+  "label": "GitHub Docs · Menjelaskan proyek melalui README",
+  "link": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+  "note": "Lihat bagian tentang tujuan proyek dan petunjuk untuk pembaca pertama."
+ },
+ "/belajar/jurnal-kesalahan-latihan/": {
+  "label": "The Learning Scientists · Strategi belajar",
+  "link": "https://www.learningscientists.org/downloadable-materials",
+  "note": "Pilih satu strategi dan uji kembali pemahamanmu setelah jeda."
+ },
+ "/belajar/memilih-pelatihan-vokasi/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/belajar/memilih-skill-pertama/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/belajar/meminta-bantuan-belajar/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/belajar/menguji-pemahaman/": {
+  "label": "The Learning Scientists · Strategi belajar",
+  "link": "https://www.learningscientists.org/downloadable-materials",
+  "note": "Pilih satu strategi dan uji kembali pemahamanmu setelah jeda."
+ },
+ "/belajar/menilai-kemajuan-skill/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/belajar/rencana-belajar-mingguan/": {
+  "label": "The Learning Scientists · Strategi belajar",
+  "link": "https://www.learningscientists.org/downloadable-materials",
+  "note": "Pilih satu strategi dan uji kembali pemahamanmu setelah jeda."
+ },
+ "/cari-kerja/menilai-kerja-remote/": {
+  "label": "Kemnaker · Memeriksa legalitas perusahaan",
+  "link": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan",
+  "note": "Gunakan kanal resmi perusahaan untuk memeriksa tawaran kerja."
+ },
+ "/cv/audit-cv-sebelum-kirim/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/cv/cv-pertama-lulusan-sma/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/cv/format-cv-terbaca/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/cv/kata-kunci-cv/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/cv/keterampilan-dengan-bukti/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/cv/nama-file-cv/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/cv/pengalaman-dengan-hasil/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/cv/ringkasan-profil-cv/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/cv/riwayat-pendidikan-jujur/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/cv/sertifikat-di-cv/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/karier/batas-komunikasi-profesional/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/karier/belajar-prosedur-baru/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/karier/hari-pertama-kerja/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/karier/melaporkan-kendala/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/karier/memberi-update-progres/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/karier/mencatat-pencapaian-kerja/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/karier/menerima-instruksi/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/karier/menerima-masukan/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/karier/prioritas-tugas/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/karier/rencana-pengembangan-90-hari/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/keamanan/tugas-online-deposit/": {
+  "label": "Kemnaker · Memeriksa legalitas perusahaan",
+  "link": "https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan",
+  "note": "Gunakan kanal resmi perusahaan untuk memeriksa tawaran kerja."
+ },
+ "/lamaran/arsip-lamaran-terkirim/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/lamaran/email-lamaran-profesional/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/lamaran/follow-up-lamaran/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/lamaran/isi-surat-dengan-bukti/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/lamaran/lamaran-lewat-formulir/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/lamaran/lamaran-lintas-bidang/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/lamaran/lampiran-yang-diminta/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/lamaran/membaca-iklan-lowongan/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/lamaran/pembuka-surat-lamaran/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/lamaran/penutup-surat-lamaran/": {
+  "label": "Harvard · CV dan surat lamaran",
+  "link": "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/logistik/glosarium-gudang/": {
+  "label": "O*NET · Penerimaan barang dan pencatatan persediaan",
+  "link": "https://www.onetonline.org/link/summary/43-5071.00",
+  "note": "Profil pekerjaan ini memberi konteks tugas pencatatan di Amerika Serikat. Ikuti prosedur di tempat kerjamu."
+ },
+ "/logistik/laporan-barang-rusak/": {
+  "label": "O*NET · Penerimaan barang dan pencatatan persediaan",
+  "link": "https://www.onetonline.org/link/summary/43-5071.00",
+  "note": "Profil pekerjaan ini memberi konteks tugas pencatatan di Amerika Serikat. Ikuti prosedur di tempat kerjamu."
+ },
+ "/logistik/mencatat-selisih-penerimaan/": {
+  "label": "O*NET · Penerimaan barang dan pencatatan persediaan",
+  "link": "https://www.onetonline.org/link/summary/43-5071.00",
+  "note": "Profil pekerjaan ini memberi konteks tugas pencatatan di Amerika Serikat. Ikuti prosedur di tempat kerjamu."
+ },
+ "/logistik/peran-checker-inbound/": {
+  "label": "O*NET · Penerimaan barang dan pencatatan persediaan",
+  "link": "https://www.onetonline.org/link/summary/43-5071.00",
+  "note": "Profil pekerjaan ini memberi konteks tugas pencatatan di Amerika Serikat. Ikuti prosedur di tempat kerjamu."
+ },
+ "/logistik/portofolio-data-logistik/": {
+  "label": "O*NET · Penerimaan barang dan pencatatan persediaan",
+  "link": "https://www.onetonline.org/link/summary/43-5071.00",
+  "note": "Profil pekerjaan ini memberi konteks tugas pencatatan di Amerika Serikat. Ikuti prosedur di tempat kerjamu."
+ },
+ "/logistik/rekonsiliasi-dokumen/": {
+  "label": "O*NET · Penerimaan barang dan pencatatan persediaan",
+  "link": "https://www.onetonline.org/link/summary/43-5071.00",
+  "note": "Profil pekerjaan ini memberi konteks tugas pencatatan di Amerika Serikat. Ikuti prosedur di tempat kerjamu."
+ },
+ "/logistik/satuan-barang/": {
+  "label": "O*NET · Penerimaan barang dan pencatatan persediaan",
+  "link": "https://www.onetonline.org/link/summary/43-5071.00",
+  "note": "Profil pekerjaan ini memberi konteks tugas pencatatan di Amerika Serikat. Ikuti prosedur di tempat kerjamu."
+ },
+ "/logistik/serah-terima-shift/": {
+  "label": "O*NET · Penerimaan barang dan pencatatan persediaan",
+  "link": "https://www.onetonline.org/link/summary/43-5071.00",
+  "note": "Profil pekerjaan ini memberi konteks tugas pencatatan di Amerika Serikat. Ikuti prosedur di tempat kerjamu."
+ },
+ "/logistik/stock-opname-latihan/": {
+  "label": "O*NET · Penerimaan barang dan pencatatan persediaan",
+  "link": "https://www.onetonline.org/link/summary/43-5071.00",
+  "note": "Profil pekerjaan ini memberi konteks tugas pencatatan di Amerika Serikat. Ikuti prosedur di tempat kerjamu."
+ },
+ "/wawancara/alasan-pindah-kerja/": {
+  "label": "Harvard · Persiapan wawancara",
+  "link": "https://careerservices.fas.harvard.edu/channels/prepare-for-an-interview/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/wawancara/catatan-setelah-wawancara/": {
+  "label": "Harvard · Persiapan wawancara",
+  "link": "https://careerservices.fas.harvard.edu/channels/prepare-for-an-interview/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/wawancara/jawaban-star/": {
+  "label": "Harvard · Persiapan wawancara",
+  "link": "https://careerservices.fas.harvard.edu/channels/prepare-for-an-interview/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/wawancara/kekurangan-dan-perbaikan/": {
+  "label": "Harvard · Persiapan wawancara",
+  "link": "https://careerservices.fas.harvard.edu/channels/prepare-for-an-interview/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/wawancara/kelebihan-dengan-contoh/": {
+  "label": "Harvard · Persiapan wawancara",
+  "link": "https://careerservices.fas.harvard.edu/channels/prepare-for-an-interview/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/wawancara/menjawab-saat-belum-tahu/": {
+  "label": "Harvard · Persiapan wawancara",
+  "link": "https://careerservices.fas.harvard.edu/channels/prepare-for-an-interview/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/wawancara/perkenalan-wawancara/": {
+  "label": "Harvard · Persiapan wawancara",
+  "link": "https://careerservices.fas.harvard.edu/channels/prepare-for-an-interview/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/wawancara/persiapan-wawancara-video/": {
+  "label": "Harvard · Persiapan wawancara",
+  "link": "https://careerservices.fas.harvard.edu/channels/prepare-for-an-interview/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/wawancara/pertanyaan-untuk-pewawancara/": {
+  "label": "Harvard · Persiapan wawancara",
+  "link": "https://careerservices.fas.harvard.edu/channels/prepare-for-an-interview/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/wawancara/simulasi-wawancara/": {
+  "label": "Harvard · Persiapan wawancara",
+  "link": "https://careerservices.fas.harvard.edu/channels/prepare-for-an-interview/",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ }
+}
