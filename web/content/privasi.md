@@ -16,7 +16,7 @@ Simpanan tidak disinkronkan antarperangkat. Pengguna dapat menghapusnya melalui 
 
 Cloudflare menyajikan situs dan dapat memproses alamat IP, informasi browser, serta catatan teknis untuk pengiriman dan keamanan. Baca [kebijakan Cloudflare](https://www.cloudflare.com/privacypolicy/). Proses tersebut terpisah dari pencarian lokal.
 
-Versi ini tidak memasang AdSense, pelacak analitik tambahan, formulir unggah CV, atau akun pengunjung. Kebijakan perlu diperbarui sebelum layanan yang mengubah pemrosesan data ditambahkan.
+Situs menggunakan tag verifikasi penerbit dan berkas ads.txt untuk pemeriksaan Google AdSense. Keduanya tidak memuat skrip iklan di browser. Saat ini situs tidak menayangkan iklan Google atau memasang pelacak analitik tambahan. Kebijakan ini akan diperbarui sebelum pemrosesan data untuk iklan diaktifkan.
 
 ## Layanan luar
 
