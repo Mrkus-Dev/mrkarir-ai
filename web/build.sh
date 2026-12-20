@@ -8,3 +8,4 @@ if [[ ${CF_PAGES:-0} == 1 && ${CF_PAGES_BRANCH:-main} != main ]]; then
 fi
 .tools/hugo --gc --minify --cleanDestinationDir --baseURL "$task_base"
 python3 scripts/check-site.py
+python3 scripts/shortcuts.py
