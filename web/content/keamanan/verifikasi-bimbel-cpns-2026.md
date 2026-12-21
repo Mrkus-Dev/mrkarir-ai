@@ -8,18 +8,19 @@
   "image": "/images/editorial/cpns-verifikasi-20261221.webp",
   "imageAlt": "Ilustrasi editorial dengan tiga langkah: cek sumber, periksa klaim, jaga data",
   "photo": {
-    "src": "/images/editorial/computer-1.webp",
-    "alt": "Laptop, tetikus, dan ponsel di atas meja",
-    "caption": "Laptop, tetikus, dan ponsel di atas meja.",
-    "file": "Computer mouse laptop and phone on a desk.jpg",
-    "width": 840,
-    "height": 473,
-    "creator": "Enoch Leung",
-    "license": "CC BY-SA 2.0",
-    "licenseurl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Computer_mouse_laptop_and_phone_on_a_desk.jpg",
-    "dateoriginal": "2017-12-05 11:18",
-    "modified": "Ukuran diubah dan disimpan sebagai WebP."
+    "src": "/images/editorial/cpns-verifikasi-20261221.webp",
+    "alt": "Ilustrasi editorial dengan tiga langkah: cek sumber, periksa klaim, jaga data",
+    "caption": "Ilustrasi editorial orisinal untuk panduan ini, bukan foto kejadian.",
+    "file": "cpns-verifikasi-20261221.webp",
+    "width": 1200,
+    "height": 630,
+    "creator": "Redaksi MrKarir AI (dibantu AI)",
+    "license": "Ketentuan penggunaan situs",
+    "licenseurl": "/ketentuan/",
+    "source": "/images/editorial/cpns-verifikasi-20261221.webp",
+    "dateoriginal": "2026-12-21",
+    "modified": "Dibuat khusus untuk artikel ini.",
+    "kind": "illustration"
   },
   "source_url": "https://www.bkn.go.id/bkn-tegaskan-tidak-ada-bimbel-cpns-yang-terkait-dengan-bkn-jangan-percaya-janji-kelulusan/",
   "source_checked_at": "2026-12-21",
@@ -53,4 +54,4 @@ Lanjutkan dengan [panduan memeriksa domain perekrut](/keamanan/cek-domain-perekr
 - [Penjelasan BKN mengenai lembaga bimbel CPNS, 15 Desember 2026](https://www.bkn.go.id/bkn-tegaskan-tidak-ada-bimbel-cpns-yang-terkait-dengan-bkn-jangan-percaya-janji-kelulusan/).
 - [Peringatan BKN mengenai domain resmi, 15 April 2026](https://www.bkn.go.id/waspada-penipuan-layanan-bkn-hanya-berdomain-bkn-go-id/).
 
-Ilustrasi sampul dibuat khusus untuk panduan ini; foto pendamping adalah ilustrasi aktivitas digital, bukan dokumentasi kegiatan CPNS.
+Ilustrasi sampul dibuat khusus untuk panduan ini dan tidak menggambarkan peristiwa atau dokumen resmi.
