@@ -1,0 +1,8 @@
+{{- $photo := .Params.photo -}}
+{{- with index hugo.Data.fotopilihan.byurl .RelPermalink -}}
+  {{- $photo = index hugo.Data.fotopilihan.library . -}}
+{{- end -}}
+{{- if and .Params.guide (not $photo) -}}
+  {{- $photo = index hugo.Data.editorialPhotos .Section -}}
+{{- end -}}
+{{- return ($photo | default (dict "src" (.Params.image | default ""))) -}}

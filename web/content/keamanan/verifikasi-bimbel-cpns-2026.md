@@ -5,26 +5,26 @@
   "guide": true,
   "assisted": true,
   "categoryLabel": "Lamaran aman",
-  "image": "/images/editorial/cpns-verifikasi-20261221.webp",
-  "imageAlt": "Ilustrasi editorial dengan tiga langkah: cek sumber, periksa klaim, jaga data",
+  "image": "/images/editorial/kantor-pusat-bkn.jpg",
+  "imageAlt": "Tampak depan gedung kantor pusat BKN dan jajaran tiang",
   "photo": {
-    "src": "/images/editorial/cpns-verifikasi-20261221.webp",
-    "alt": "Ilustrasi editorial dengan tiga langkah: cek sumber, periksa klaim, jaga data",
-    "caption": "Ilustrasi editorial orisinal untuk panduan ini, bukan foto kejadian.",
-    "file": "cpns-verifikasi-20261221.webp",
-    "width": 1200,
-    "height": 630,
-    "creator": "Redaksi MrKarir AI (dibantu AI)",
-    "license": "Ketentuan penggunaan situs",
-    "licenseurl": "/ketentuan/",
-    "source": "/images/editorial/cpns-verifikasi-20261221.webp",
-    "dateoriginal": "2026-12-21",
-    "modified": "Dibuat khusus untuk artikel ini.",
-    "kind": "illustration"
+    "src": "/images/editorial/kantor-pusat-bkn.jpg",
+    "alt": "Tampak depan gedung kantor pusat BKN dan jajaran tiang",
+    "caption": "Kantor pusat BKN, September 2021.",
+    "modified": "Versi Wikimedia Commons.",
+    "file": "Gedung_Kantor_Pusat_Badan_Kepegawaian_Negara_(BKN,_2021).jpg",
+    "width": 572,
+    "height": 380,
+    "creator": "Badan Kepegawaian Negara",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGedung_Kantor_Pusat_Badan_Kepegawaian_Negara_%28BKN%2C_2021%29.jpg",
+    "license": "Public domain",
+    "licenseurl": "https://commons.wikimedia.org/wiki/File%3AGedung_Kantor_Pusat_Badan_Kepegawaian_Negara_%28BKN%2C_2021%29.jpg#Licensing",
+    "dateoriginal": "September 2021",
+    "kind": "photo"
   },
   "source_url": "https://www.bkn.go.id/bkn-tegaskan-tidak-ada-bimbel-cpns-yang-terkait-dengan-bkn-jangan-percaya-janji-kelulusan/",
   "source_checked_at": "2026-12-21",
-  "editorial": "Panduan orisinal redaksi dengan bantuan AI; rujukan primer dan ilustrasi editorial."
+  "editorial": "Panduan redaksi dengan bantuan AI dan rujukan primer. Foto arsip disertai kredit."
 }
 
 Penyedia materi latihan CPNS dapat membantu seseorang belajar, tetapi layanan belajar tidak sama dengan proses seleksi pemerintah. Pada 15 Desember 2026, BKN kembali menjelaskan bahwa penyedia bimbingan belajar untuk persiapan SKD CPNS tidak berafiliasi dengan BKN. Logo atau nama instansi pada iklan bukan tanda kemitraan.
@@ -53,5 +53,3 @@ Lanjutkan dengan [panduan memeriksa domain perekrut](/keamanan/cek-domain-perekr
 
 - [Penjelasan BKN mengenai lembaga bimbel CPNS, 15 Desember 2026](https://www.bkn.go.id/bkn-tegaskan-tidak-ada-bimbel-cpns-yang-terkait-dengan-bkn-jangan-percaya-janji-kelulusan/).
 - [Peringatan BKN mengenai domain resmi, 15 April 2026](https://www.bkn.go.id/waspada-penipuan-layanan-bkn-hanya-berdomain-bkn-go-id/).
-
-Ilustrasi sampul dibuat khusus untuk panduan ini dan tidak menggambarkan peristiwa atau dokumen resmi.
