@@ -5,10 +5,10 @@ description = "Rujukan resmi yang melengkapi panduan serta batas penggunaannya."
 
 Artikel MrKarir AI adalah naskah orisinal dengan contoh latihan. Daftar berikut memudahkan penelusuran topik. Tautan bukan tanda kerja sama atau pernyataan bahwa seluruh prosedur lembaga sama dengan contoh di artikel.
 
-- [CareerOneStop — Resume Writing Guide](https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true)
-- [CareerOneStop — Cover letters](https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx)
-- [CareerOneStop — Get ready to interview](https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true)
-- [CareerOneStop — Virtual interviews](https://cloudfront.careeronestop.org/JobSearch/Interview/virtual-interviews.aspx)
+- [National Careers Service — Cara menulis CV](https://nationalcareers.service.gov.uk/careers-advice/cv-sections)
+- [National Careers Service — Menyusun surat lamaran](https://nationalcareers.service.gov.uk/careers-advice/covering-letter)
+- [National Careers Service — Persiapan wawancara](https://nationalcareers.service.gov.uk/careers-advice/interview-advice/interview-advice)
+- [National Careers Service — Wawancara video](https://nationalcareers.service.gov.uk/careers-advice/how-to-do-well-in-video-interviews/)
 - [Kemnaker — Cegah loker palsu](https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan)
 - [FTC — Job scams](https://consumer.ftc.gov/articles/job-scams)
 - [FTC — Task scams](https://consumer.ftc.gov/consumer-alerts/2025/08/how-spot-avoid-task-scams)

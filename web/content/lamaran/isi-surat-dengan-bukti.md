@@ -36,4 +36,4 @@ Pilih dua kebutuhan iklan dan tulis masing-masing satu paragraf pendek. Hapus ka
 
 ## Bacaan terkait
 
-[CareerOneStop — Cover letters](https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx). Rujukan ini melengkapi topik; contoh dan latihan pada artikel merupakan susunan orisinal MrKarir AI. Tautan bukan tanda afiliasi atau jaminan hasil.
+[National Careers Service — Menyusun surat lamaran](https://nationalcareers.service.gov.uk/careers-advice/covering-letter). Rujukan ini melengkapi topik; contoh dan latihan pada artikel merupakan susunan orisinal MrKarir AI. Tautan bukan tanda afiliasi atau jaminan hasil.

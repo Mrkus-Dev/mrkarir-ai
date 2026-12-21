@@ -36,4 +36,4 @@ Dalam beberapa menit setelah sesi, tulis tiga fakta, satu pembelajaran, dan satu
 
 ## Bacaan terkait
 
-[CareerOneStop — Get ready to interview](https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true). Rujukan ini melengkapi topik; contoh dan latihan pada artikel merupakan susunan orisinal MrKarir AI. Tautan bukan tanda afiliasi atau jaminan hasil.
+[National Careers Service — Persiapan wawancara](https://nationalcareers.service.gov.uk/careers-advice/interview-advice/interview-advice). Rujukan ini melengkapi topik; contoh dan latihan pada artikel merupakan susunan orisinal MrKarir AI. Tautan bukan tanda afiliasi atau jaminan hasil.

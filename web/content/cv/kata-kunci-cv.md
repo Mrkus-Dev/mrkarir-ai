@@ -36,4 +36,4 @@ Buat tabel kecil berisi lima kebutuhan posisi dan bukti yang kamu miliki. Biarka
 
 ## Bacaan terkait
 
-[CareerOneStop — Resume Writing Guide](https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true). Rujukan ini melengkapi topik; contoh dan latihan pada artikel merupakan susunan orisinal MrKarir AI. Tautan bukan tanda afiliasi atau jaminan hasil.
+[National Careers Service — Cara menulis CV](https://nationalcareers.service.gov.uk/careers-advice/cv-sections). Rujukan ini melengkapi topik; contoh dan latihan pada artikel merupakan susunan orisinal MrKarir AI. Tautan bukan tanda afiliasi atau jaminan hasil.

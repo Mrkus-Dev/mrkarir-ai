@@ -36,4 +36,4 @@ Jalankan uji singkat dan tulis dua masalah yang ditemukan. Selesaikan yang palin
 
 ## Bacaan terkait
 
-[CareerOneStop — Virtual interviews](https://cloudfront.careeronestop.org/JobSearch/Interview/virtual-interviews.aspx). Rujukan ini melengkapi topik; contoh dan latihan pada artikel merupakan susunan orisinal MrKarir AI. Tautan bukan tanda afiliasi atau jaminan hasil.
+[National Careers Service — Wawancara video](https://nationalcareers.service.gov.uk/careers-advice/how-to-do-well-in-video-interviews/). Rujukan ini melengkapi topik; contoh dan latihan pada artikel merupakan susunan orisinal MrKarir AI. Tautan bukan tanda afiliasi atau jaminan hasil.

@@ -20,10 +20,10 @@ CATEGORIES = {
  'karier':('Dunia kerja','Menyiapkan komunikasi, kebiasaan kerja, dan pengembangan kemampuan.')
 }
 SOURCES = {
- 'resume':('CareerOneStop — Resume Writing Guide','https://cloudfront.careeronestop.org/JobSearch/Resumes/ResumeGuide/introduction.aspx?frd=true'),
- 'letter':('CareerOneStop — Cover letters','https://cloudfront.careeronestop.org/JobSearch/Resumes/cover-letters.aspx'),
- 'interview':('CareerOneStop — Get ready to interview','https://cloudfront.careeronestop.org/JobSearch/Interview/get-ready.aspx?frd=true'),
- 'virtual':('CareerOneStop — Virtual interviews','https://cloudfront.careeronestop.org/JobSearch/Interview/virtual-interviews.aspx'),
+ 'resume':('National Careers Service — Cara menulis CV','https://nationalcareers.service.gov.uk/careers-advice/cv-sections'),
+ 'letter':('National Careers Service — Menyusun surat lamaran','https://nationalcareers.service.gov.uk/careers-advice/covering-letter'),
+ 'interview':('National Careers Service — Persiapan wawancara','https://nationalcareers.service.gov.uk/careers-advice/interview-advice/interview-advice'),
+ 'virtual':('National Careers Service — Wawancara video','https://nationalcareers.service.gov.uk/careers-advice/how-to-do-well-in-video-interviews/'),
  'kemnaker':('Kemnaker — Cegah loker palsu','https://www.kemnaker.go.id/news/detail/cegah-loker-palsu-kemnaker-minta-masyarakat-pastikan-legalitas-perusahaan'),
  'ftc':('FTC — Job scams','https://consumer.ftc.gov/articles/job-scams'),
  'task':('FTC — Task scams','https://consumer.ftc.gov/consumer-alerts/2025/08/how-spot-avoid-task-scams'),
