@@ -13,7 +13,7 @@ Kami membuka kerja sama untuk topik pelatihan kerja, perangkat administrasi, dan
 
 Kirim nama organisasi, situs resmi, manfaat bagi pembaca, jangka waktu, dan anggaran yang diusulkan. Hindari menyertakan data pribadi pelanggan. Redaksi akan menilai materi dan membahas biaya sebelum penayangan.
 
-[Kirim proposal lewat email](mailto:2018450022@student.umj.ac.id?subject=Proposal%20MrKarir AI) atau lihat [kanal kontak](/kontak/).
+[Kirim proposal lewat email](mailto:2018450022@student.umj.ac.id?subject=Proposal%20MrKarir%20AI) atau lihat [kanal kontak](/kontak/).
 
 ## Independensi redaksi
 
