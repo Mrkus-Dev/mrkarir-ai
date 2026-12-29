@@ -115,8 +115,7 @@ public final class MainActivity extends Activity {
         worker.execute(() -> {
             String result = "Dashboard privat · " + probe(address, true)
                     + "\n\nMRKARIR AI · " + probe(URI.create("https://mrkarirai.web.id/"), false)
-                    + "\n\nPeluangKu · " + probe(URI.create("https://peluangku.web.id/"), false)
-                    + "\n\nSorot AI · " + probe(URI.create("https://sorot-ai.oksi61073.workers.dev/"), false);
+                    + "\n\nPeluangKu · " + probe(URI.create("https://peluangku.web.id/"), false);
             runOnUiThread(() -> {
                 if (!isDestroyed()) {
                     status.setText(result);
